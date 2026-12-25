@@ -33,7 +33,7 @@ function friendItem(friend, index, n) {
     avatar.onerror = () => avatar.replaceWith(mk('span', 'friend-avatar friend-initial', initialOf(friend)));
   }
   const info = mk('span', 'friend-info');
-  info.append(mk('span', 'friend-name', friend.nick || friend.nombre), mk('span', 'friend-status', friend.alias));
+  info.append(mk('span', 'friend-name', friend.nick || friend.name), mk('span', 'friend-status', friend.alias));
   el.append(
     mk('span', 'fi-num', String(n + 1).padStart(2, '0')),
     mk('span', 'fi-caret', '▸'),
@@ -65,7 +65,7 @@ export function fitTildes() {
 export function buildFriends(friends) {
   const items = [];
   friends.forEach((f, index) => {
-    if (f.destacado && !f.oculto) items.push(friendItem(f, index, items.length));
+    if (f.featured && !f.hidden) items.push(friendItem(f, index, items.length));
   });
   $('friends-inner').replaceChildren(...items, tildes());
   $('fp-count').textContent = items.length;

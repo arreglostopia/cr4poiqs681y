@@ -237,7 +237,7 @@ html.inside .scanlines, html.inside .checker-top, html.inside .corner { display:
 }
 
 /* ============================================================
-   V1.4 — PORTADA TERMINAL (a juego con el interior del perfil)
+   V1.4 — TERMINAL COVER (matching the profile interior)
    ============================================================ */
 :root {
   --f-pixel: 'Press Start 2P', ui-monospace, monospace;
@@ -256,7 +256,7 @@ html.inside .scanlines, html.inside .checker-top, html.inside .corner { display:
 
 .corner { font-family: var(--f-term); font-size: 13px; color: rgba(0, 229, 255, .4); }
 
-/* ventana como pantalla de terminal */
+/* window as a terminal screen */
 .win {
   background:
     repeating-linear-gradient(to bottom, transparent 0 2px, rgba(0, 0, 0, .16) 2px 4px),
@@ -299,7 +299,7 @@ html.inside .scanlines, html.inside .checker-top, html.inside .corner { display:
   animation: blink 1.1s steps(1) infinite;
 }
 
-/* contenido terminal */
+/* terminal content */
 .win-body { padding: 44px 30px 42px; }
 .title {
   font-family: var(--f-crt); font-weight: 400; letter-spacing: 1px;
@@ -337,7 +337,7 @@ html.inside .scanlines, html.inside .checker-top, html.inside .corner { display:
   color: var(--an-green); text-shadow: 0 0 8px rgba(125, 255, 176, .45);
 }
 
-/* etiqueta flotante como ticket de terminal */
+/* floating tag as a terminal ticket */
 .tag.t2 {
   bottom: 44px; left: -14px;
   padding: 8px 12px;
@@ -350,7 +350,7 @@ html.inside .scanlines, html.inside .checker-top, html.inside .corner { display:
   animation: none;
 }
 
-/* boton prompt principal */
+/* main prompt button */
 .start-btn {
   position: relative; display: inline-flex; align-items: center; gap: 10px;
   padding: 14px 30px;
@@ -423,7 +423,7 @@ html.inside .scanlines, html.inside .checker-top, html.inside .corner { display:
 }
 
 /* ============================================================
-   V1.8 — PANTALLA CRT (portada) y tabline de la ventana
+   V1.8 — CRT SCREEN (cover) and window tabline
    ============================================================ */
 .aurora { opacity: .55; }
 #sparkles { opacity: .55; }

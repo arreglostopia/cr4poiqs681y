@@ -89,7 +89,7 @@ export async function changeMusic(file) {
   const ok = await canPlay(url);
   if (id !== request) return;
   if (!ok) {
-    console.warn('No se encontró la canción:', url);
+    console.warn('Song not found:', url);
     return;
   }
   if (inParent()) playInParent(url); else playLocal(url);

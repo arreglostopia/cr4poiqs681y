@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title data-t="pageTitle">TU_ALIAS — perfil</title>
+<title data-t="pageTitle">YOUR_ALIAS — profile</title>
 <link rel="icon" href="data:,">
 <link rel="preload" href="assets/fonts/rock-salt.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
@@ -12,8 +12,8 @@
 <link rel="preload" href="assets/fonts/share-tech-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/profile.json" as="fetch" crossorigin>
 <link rel="preload" href="data/friends.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="css/fonts.css?v=1.8">
-<link rel="stylesheet" href="css/profile.css?v=1.8">
+<link rel="stylesheet" href="css/fonts.css?v=1.9">
+<link rel="stylesheet" href="css/profile.css?v=1.9">
 <link rel="modulepreload" href="js/shared/dom.js">
 <link rel="modulepreload" href="js/shared/effects.js">
 <link rel="modulepreload" href="js/profile/card.js">
@@ -28,7 +28,7 @@
 <link rel="modulepreload" href="js/profile/boot.js">
 <link rel="modulepreload" href="js/profile/glitch.js">
 <script src="js/shared/check-server.js"></script>
-<script type="module" src="js/profile/main.js?v=1.8"></script>
+<script type="module" src="js/profile/main.js?v=1.9"></script>
 </head>
 <body>
 
@@ -37,43 +37,43 @@
 <canvas id="rain"></canvas>
 <div class="crt" aria-hidden="true"></div>
 
-<div id="dedi-overlay"></div>
-<div id="dedi-modal" role="dialog" aria-modal="true" aria-labelledby="dedi-name">
-  <div class="dedi-tabline" aria-hidden="true">
-    <span class="dedi-tab"><i>1</i><b>dedicatoria</b><em>●</em></span>
-    <span class="dedi-tab-path" id="dedi-path"></span>
+<div id="letter-overlay"></div>
+<div id="letter-modal" role="dialog" aria-modal="true" aria-labelledby="letter-name">
+  <div class="letter-tabline" aria-hidden="true">
+    <span class="letter-tab"><i>1</i><b>dedication</b><em>●</em></span>
+    <span class="letter-tab-path" id="letter-path"></span>
   </div>
-  <div class="dedi-header">
-    <div class="dedi-avatar-frame">
-      <img id="dedi-avatar" alt="">
-      <div class="dedi-fallback" id="dedi-avatar-fallback">✦</div>
+  <div class="letter-header">
+    <div class="letter-avatar-frame">
+      <img id="letter-avatar" alt="">
+      <div class="letter-fallback" id="letter-avatar-fallback">✦</div>
     </div>
-    <div class="dedi-id">
-      <div class="dedi-name" id="dedi-name"></div>
-      <div class="dedi-alias" id="dedi-alias"></div>
+    <div class="letter-id">
+      <div class="letter-name" id="letter-name"></div>
+      <div class="letter-alias" id="letter-alias"></div>
     </div>
-    <button type="button" class="dedi-close" id="dedi-close" aria-label="Cerrar">
+    <button type="button" class="letter-close" id="letter-close" aria-label="Close">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
         <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
       </svg>
     </button>
   </div>
-  <div class="dedi-label" aria-hidden="true" data-t="letters.hint"></div>
-  <div class="dedi-body" id="dedi-body">
-    <div class="dedi-gutter" id="dedi-gutter" aria-hidden="true"></div>
-    <div id="dedi-text"></div>
+  <div class="letter-label" aria-hidden="true" data-t="letters.hint"></div>
+  <div class="letter-body" id="letter-body">
+    <div class="letter-gutter" id="letter-gutter" aria-hidden="true"></div>
+    <div id="letter-text"></div>
   </div>
-  <div class="dedi-status" aria-hidden="true">
-    <span class="dedi-mode">NORMAL</span>
-    <span class="dedi-branch">main</span>
-    <span class="dedi-file">dedicatoria</span>
-    <span class="dedi-spacer"></span>
-    <span class="dedi-enc">utf-8 · unix</span>
-    <span class="dedi-pos" id="dedi-pos">ln 1, col 1</span>
+  <div class="letter-status" aria-hidden="true">
+    <span class="letter-mode">NORMAL</span>
+    <span class="letter-branch">main</span>
+    <span class="letter-file">dedication</span>
+    <span class="letter-spacer"></span>
+    <span class="letter-enc">utf-8 · unix</span>
+    <span class="letter-pos" id="letter-pos">ln 1, col 1</span>
   </div>
-  <div class="dedi-foot">
-    <span class="dedi-prompt" aria-hidden="true">:</span>
-    <a class="home-btn empty" id="dedi-home" target="_blank" rel="noopener noreferrer" aria-disabled="true">
+  <div class="letter-foot">
+    <span class="letter-prompt" aria-hidden="true">:</span>
+    <a class="home-btn empty" id="letter-home" target="_blank" rel="noopener noreferrer" aria-disabled="true">
       <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
         <circle class="puff" cx="29" cy="9" r="2.4"/><circle class="puff p2" cx="29" cy="9" r="2"/>
         <rect x="26" y="9" width="5" height="9" fill="currentColor"/>
@@ -85,7 +85,7 @@
       </svg>
       <span id="home-label"></span>
     </a>
-    <span class="dedi-foot-note" id="home-note"></span>
+    <span class="letter-foot-note" id="home-note"></span>
   </div>
 </div>
 
@@ -134,7 +134,7 @@
 
     <aside class="side">
       <div class="polaroid-wrap">
-        <div class="flip" id="flip" role="button" tabindex="0" aria-pressed="false" aria-label="Girar la foto para ver la ficha">
+        <div class="flip" id="flip" role="button" tabindex="0" aria-pressed="false" aria-label="Flip the photo to see the ID card">
         <div class="polaroid codec">
           <div class="codec-top">
             <span class="codec-call"><i></i>CALL</span>
@@ -178,7 +178,7 @@
     <div class="fp-head">
       <span class="fp-title" data-t="friendsPanel.title"></span>
       <span class="fp-count" id="fp-count"></span>
-      <button type="button" class="fp-close" id="fp-close" aria-label="Cerrar amigos">✕</button>
+      <button type="button" class="fp-close" id="fp-close" aria-label="Close friends">✕</button>
     </div>
     <div class="fp-note" data-t="friendsPanel.note"></div>
     <div class="fp-body">
@@ -200,8 +200,8 @@
   </div>
 </main>
 
-<section class="wall" id="muro" aria-labelledby="muro-title" hidden>
-  <h2 class="wall-head" id="muro-title" data-t="wall.title"></h2>
+<section class="wall" id="wall" aria-labelledby="wall-title" hidden>
+  <h2 class="wall-head" id="wall-title" data-t="wall.title"></h2>
   <p class="wall-sub"><span id="wall-count"></span> <span data-t="wall.subtitle"></span></p>
   <div class="wall-grid" id="wall-grid"></div>
 </section>
@@ -234,9 +234,9 @@
       <span class="nw-time" id="nw-time">0:00</span>
     </div>
     <div class="nw-song"><span id="nw-title"></span></div>
-    <div class="nw-prog" id="nw-prog" role="slider" aria-label="Progreso de la canción"><div class="nw-fill" id="nw-fill"></div></div>
+    <div class="nw-prog" id="nw-prog" role="slider" aria-label="Song progress"><div class="nw-fill" id="nw-fill"></div></div>
   </div>
-  <button class="nw-btn" id="nw-btn" aria-label="Pausar / reproducir">
+  <button class="nw-btn" id="nw-btn" aria-label="Pause / play">
     <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg>
     <svg class="ic-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
   </button>

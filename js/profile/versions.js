@@ -26,7 +26,7 @@ async function showImage(img, fallback, url, id) {
   if (id !== request) return;
   img.style.display = ok ? '' : 'none';
   fallback.style.display = ok ? 'none' : 'flex';
-  if (ok) img.src = url; else console.warn('No se encontró la imagen:', url);
+  if (ok) img.src = url; else console.warn('Image not found:', url);
 }
 
 function setText(el, text, ms) {

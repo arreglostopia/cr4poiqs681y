@@ -1,4 +1,4 @@
-/* V1.0 — ELECTRIC BLUE (tema principal) */
+/* V1.0 — ELECTRIC BLUE (main theme) */
 :root {
   --void: #03060d;
   --plum: #0a1a2a;
@@ -16,7 +16,7 @@
   --line: rgba(var(--ln), 0.28);
 }
 
-/* V2.0 — EMBER CRIMSON (modo alternativo) */
+/* V2.0 — EMBER CRIMSON (alternate mode) */
 :root { --quote-max: 46px; }
 :root.v2 {
   --quote-max: 39px;
@@ -542,14 +542,14 @@ html.modal-open .av-g, html.modal-open #avatar-img { animation-play-state: pause
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
 }
 
-#dedi-overlay {
+#letter-overlay {
   position: fixed; inset: 0; z-index: 200;
   background: radial-gradient(circle at center, rgba(var(--ov1), .6), rgba(var(--ov2), .9));
   opacity: 0; visibility: hidden; transition: opacity .35s ease;
 }
-#dedi-overlay.show { opacity: 1; visibility: visible; }
+#letter-overlay.show { opacity: 1; visibility: visible; }
 
-#dedi-modal {
+#letter-modal {
   position: fixed; top: 50%; left: 50%; z-index: 201;
   width: min(520px, 92vw); max-height: min(640px, 84vh);
   transform: translate(-50%, -40%) rotate(-4deg) scale(.88);
@@ -563,57 +563,57 @@ html.modal-open .av-g, html.modal-open #avatar-img { animation-play-state: pause
   border-radius: 4px;
   box-shadow: 0 30px 80px rgba(0, 0, 0, .75), 0 0 60px rgba(var(--ac), .35);
 }
-#dedi-modal.show { opacity: 1; visibility: visible; transform: translate(-50%, -50%) rotate(-1deg) scale(1); }
-#dedi-modal .tape { top: -13px; width: 110px; }
-#dedi-modal .tape.t2 { top: auto; bottom: -12px; left: auto; right: 30px; transform: rotate(8deg); background: repeating-linear-gradient(45deg, rgba(10, 6, 10, .9) 0 8px, rgba(240, 240, 240, .85) 8px 16px); }
+#letter-modal.show { opacity: 1; visibility: visible; transform: translate(-50%, -50%) rotate(-1deg) scale(1); }
+#letter-modal .tape { top: -13px; width: 110px; }
+#letter-modal .tape.t2 { top: auto; bottom: -12px; left: auto; right: 30px; transform: rotate(8deg); background: repeating-linear-gradient(45deg, rgba(10, 6, 10, .9) 0 8px, rgba(240, 240, 240, .85) 8px 16px); }
 
-.dedi-header { display: flex; align-items: center; gap: 16px; padding: 30px 28px 14px; flex-shrink: 0; }
-.dedi-avatar-frame {
+.letter-header { display: flex; align-items: center; gap: 16px; padding: 30px 28px 14px; flex-shrink: 0; }
+.letter-avatar-frame {
   width: 64px; height: 64px; border-radius: 50%; flex-shrink: 0; overflow: hidden;
   border: 3px solid #fff; box-shadow: 0 0 0 2px var(--orchid), 0 6px 16px rgba(var(--ik), .35);
   background: var(--plum); display: flex; align-items: center; justify-content: center;
 }
-.dedi-avatar-frame img { width: 100%; height: 100%; object-fit: cover; }
-.dedi-fallback { display: none; align-items: center; justify-content: center; width: 100%; height: 100%; color: var(--lilac); font-family: 'Rock Salt', cursive; font-size: 22px; }
-.dedi-id { flex: 1; min-width: 0; }
-.dedi-name { font-family: 'Pinyon Script', cursive; font-size: 40px; line-height: 1; color: var(--ink1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.dedi-alias { font-family: 'Caveat', cursive; font-size: 22px; line-height: 1.05; color: var(--ink2); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.dedi-close {
+.letter-avatar-frame img { width: 100%; height: 100%; object-fit: cover; }
+.letter-fallback { display: none; align-items: center; justify-content: center; width: 100%; height: 100%; color: var(--lilac); font-family: 'Rock Salt', cursive; font-size: 22px; }
+.letter-id { flex: 1; min-width: 0; }
+.letter-name { font-family: 'Pinyon Script', cursive; font-size: 40px; line-height: 1; color: var(--ink1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.letter-alias { font-family: 'Caveat', cursive; font-size: 22px; line-height: 1.05; color: var(--ink2); overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.letter-close {
   border: 0;
   width: 32px; height: 32px; border-radius: 50%; flex-shrink: 0; cursor: pointer;
   display: flex; align-items: center; justify-content: center;
   background: rgba(var(--ik), .1); color: var(--ink1); transition: transform .3s, background .2s;
 }
-.dedi-close:hover { background: var(--rose); color: #fff; transform: rotate(90deg); }
-.dedi-close svg { width: 14px; height: 14px; }
+.letter-close:hover { background: var(--rose); color: #fff; transform: rotate(90deg); }
+.letter-close svg { width: 14px; height: 14px; }
 
-.dedi-body { padding: 4px 28px 34px; overflow-y: auto; flex: 1; }
-.dedi-body.typing { cursor: pointer; }
-.dedi-label { height: 24px; font-family: 'Caveat', cursive; font-size: 19px; line-height: 24px; color: var(--ink2); margin-bottom: 4px; opacity: 0; transition: opacity .3s; }
-.dedi-body.typing .dedi-label { opacity: .85; }
-#dedi-text { font-size: 20px; line-height: 32px; font-weight: 600; color: var(--ink0); white-space: pre-wrap; }
+.letter-body { padding: 4px 28px 34px; overflow-y: auto; flex: 1; }
+.letter-body.typing { cursor: pointer; }
+.letter-label { height: 24px; font-family: 'Caveat', cursive; font-size: 19px; line-height: 24px; color: var(--ink2); margin-bottom: 4px; opacity: 0; transition: opacity .3s; }
+.letter-body.typing .letter-label { opacity: .85; }
+#letter-text { font-size: 20px; line-height: 32px; font-weight: 600; color: var(--ink0); white-space: pre-wrap; }
 
-#dedi-text .ch { opacity: 0; }
-#dedi-text .ch.on { opacity: 1; animation: inkDry .9s ease-out; }
+#letter-text .ch { opacity: 0; }
+#letter-text .ch.on { opacity: 1; animation: inkDry .9s ease-out; }
 @keyframes inkDry {
   0%   { opacity: 0; color: var(--orchid); text-shadow: 0 0 14px var(--rose); }
   25%  { opacity: 1; color: var(--orchid); text-shadow: 0 0 10px var(--rose); }
   100% { opacity: 1; color: var(--ink0); text-shadow: 0 0 0 transparent; }
 }
-#dedi-text .ch.pen { position: relative; }
-#dedi-text .ch.pen::after { content: '✦'; position: absolute; left: 100%; top: -.55em; font-size: 15px; line-height: 1; color: var(--orchid); text-shadow: 0 0 10px var(--rose); pointer-events: none; }
-.dedi-body.typing #dedi-text::after { display: none; }
-#dedi-text::after {
+#letter-text .ch.pen { position: relative; }
+#letter-text .ch.pen::after { content: '✦'; position: absolute; left: 100%; top: -.55em; font-size: 15px; line-height: 1; color: var(--orchid); text-shadow: 0 0 10px var(--rose); pointer-events: none; }
+.letter-body.typing #letter-text::after { display: none; }
+#letter-text::after {
   content: ''; display: inline-block; width: 2px; height: 1em; margin-left: 2px; vertical-align: text-bottom;
   background: var(--orchid); animation: caret .9s steps(1) infinite;
 }
 @keyframes caret { 50% { opacity: 0; } }
 
-.dedi-foot {
+.letter-foot {
   flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 14px 28px 22px; border-top: 2px dashed rgba(var(--ik), .25);
 }
-.dedi-foot-note { font-family: 'Rock Salt', cursive; font-size: 11px; color: var(--ink2); opacity: .8; }
+.letter-foot-note { font-family: 'Rock Salt', cursive; font-size: 11px; color: var(--ink2); opacity: .8; }
 .home-btn {
   position: relative; display: inline-flex; align-items: center; gap: 10px;
   padding: 9px 22px 9px 14px; border-radius: 999px;
@@ -868,10 +868,10 @@ html.mini .v2-ring { animation-name: v2RingMini; }
 
 
 /* ============================================================
-   V1.1 — DISTRIBUCIÓN COLLAGE (misma estética, nuevo espejado)
-   Contenido a la izquierda · polaroid grande a la derecha
-   Reproductor arriba-izquierda · tienda arriba-derecha
-   Marquee inclinado abajo · botón V2 abajo-derecha
+   V1.1 — COLLAGE LAYOUT (same look, mirrored composition)
+   Content on the left · large polaroid on the right
+   Player top-left · shop top-right
+   Tilted marquee at the bottom · V2 button bottom-right
    ============================================================ */
 body { padding: 80px 20px 92px; }
 .window { width: min(720px, 100%); }
@@ -945,7 +945,7 @@ body { padding: 80px 20px 92px; }
   50%      { transform: rotate(4.5deg); }
 }
 
-/* con el panel de amigos abierto, ocultar lo que asoma fuera de la ventana */
+/* with the friends panel open, hide anything peeking outside the window */
 .polaroid-wrap, .ticket, .marquee { transition: opacity .2s ease, visibility .2s; }
 .panel-open .polaroid-wrap, .panel-open .ticket, .panel-open .marquee { opacity: 0; visibility: hidden; }
 .polaroid .photo { aspect-ratio: 4 / 4.5; }
@@ -1074,9 +1074,9 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 
 
 /* ============================================================
-   V1.2 — INTERIOR TERMINAL HÍBRIDO (píxel + ANSI por tema)
-   Solo dentro de .window: la polaroid, la portada y el fondo
-   conservan su estilo artesanal original.
+   V1.2 — HYBRID TERMINAL INTERIOR (pixel + ANSI per theme)
+   Only inside .window: the polaroid, the cover and the background
+   keep their original handmade style.
    ============================================================ */
 :root {
   --f-pixel: 'Press Start 2P', ui-monospace, monospace;
@@ -1118,10 +1118,10 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
   --quote-px: 43px;
 }
 
-/* altura mínima del collage para que polaroid, ticket y marquee respiren */
+/* minimum collage height so polaroid, ticket and marquee can breathe */
 .layout { min-height: 512px; }
 
-/* barra de título tipo terminal */
+/* terminal-style title bar */
 .window .titlebar { padding: 9px 22px; }
 .window .tb-title {
   top: 50%; transform: translate(-50%, -50%);
@@ -1146,7 +1146,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
   background: var(--an-green); box-shadow: 0 0 8px var(--an-green);
 }
 
-/* cita en fuente CRT pixel + color ANSI */
+/* quote in pixel CRT font + ANSI color */
 .window .quote { padding: 0; }
 .window .quote p {
   font-family: var(--f-crt); font-style: normal; font-weight: 400;
@@ -1167,7 +1167,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 }
 .window .scribble::before { content: '> '; color: var(--an-green); }
 
-/* ABOUT ME: etiqueta monoespaciada como las del codec */
+/* ABOUT ME: monospace label like the codec ones */
 .window .about-head {
   margin-top: 20px; gap: 10px;
   font-family: var(--f-term); font-size: 16px; font-weight: 400;
@@ -1180,7 +1180,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
   height: 1px; background: repeating-linear-gradient(90deg, var(--an-line) 0 6px, transparent 6px 12px);
 }
 
-/* stickers: etiquetas-prompt emparentadas con Friends, sin clonar el boton */
+/* stickers: prompt labels related to Friends, without cloning the button */
 .window .stickers { gap: 9px; margin-top: 14px; }
 .window .sticker {
   --tilt: 0deg;
@@ -1218,7 +1218,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
   box-shadow: 2px 2px 0 rgba(0, 0, 0, .5);
 }
 
-/* botón de amigos estilo prompt */
+/* friends button in prompt style */
 .window .friends-btn {
   margin-top: 20px; padding: 9px 16px; gap: 9px;
   font-family: var(--f-term); font-style: normal; font-weight: 400;
@@ -1244,7 +1244,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 .window .friends-btn svg { width: 15px; height: 15px; }
 .window .friends-btn .heart { color: var(--an-warn); }
 
-/* ticket de ID pixel + ANSI */
+/* ID ticket pixel + ANSI */
 .window .ticket {
   padding: 8px 12px;
   font-family: var(--f-pixel); font-style: normal; font-size: 10px;
@@ -1258,7 +1258,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 .window .ticket::before, .window .ticket::after { display: none; }
 .window .ticket b { color: var(--an-bright); font-weight: 400; letter-spacing: 0; }
 
-/* marquee como ticker de terminal */
+/* marquee as a terminal ticker */
 .window .marquee {
   background: var(--an-panel);
   border: 1px solid var(--an-line);
@@ -1271,7 +1271,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 }
 .window .marquee-track em { color: var(--an-accent); text-shadow: 0 0 8px var(--an-glow); }
 
-/* panel de amigos estilo terminal */
+/* friends panel in terminal style */
 .window .friends-panel {
   inset: 8px; z-index: 50;
   border-radius: 4px;
@@ -1372,13 +1372,13 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 
 
 /* ============================================================
-   V1.3 — CODEC INTERCOM (foto compacta tipo Metal Gear)
-   y barra de estado inferior integrada en la ventana
+   V1.3 — CODEC INTERCOM (compact Metal Gear photo)
+   and bottom status bar built into the window
    ============================================================ */
 :root { --an-screen: #03101a; }
 :root.v2 { --an-screen: #150705; }
 
-/* columna derecha: módulo codec compacto en lugar de polaroid grande */
+/* right column: compact codec module instead of the large polaroid */
 .window .side {
   padding: 66px 0 0;
   align-items: flex-start;
@@ -1480,7 +1480,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 }
 .window .flip:hover .flip-hint { transform: rotate(180deg); opacity: 1; }
 
-/* reverso: ficha como pantalla de datos del codec */
+/* back side: ID card as the codec data screen */
 .window .polaroid.back {
   padding: 13px 12px 10px;
   color: var(--an-bright);
@@ -1511,7 +1511,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 }
 .window .id-num { margin-top: 5px; font-family: var(--f-term); font-size: 12px; letter-spacing: 2px; color: var(--an-accent); }
 
-/* ticket como etiqueta bajo el codec */
+/* ticket as a label below the codec */
 .window .ticket {
   position: relative; right: auto; bottom: auto;
   align-self: flex-end;
@@ -1520,7 +1520,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
   z-index: 9;
 }
 
-/* marquee convertido en barra de estado inferior integrada */
+/* marquee turned into an integrated bottom status bar */
 .window .marquee {
   position: absolute; left: 0; right: 0; bottom: 0; z-index: 8;
   display: flex; align-items: center;
@@ -1575,11 +1575,11 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 }
 
 /* ============================================================
-   V1.5 — COHERENCIA TOTAL: reproductor, tienda, boton V2,
-   muro, modal de dedicatorias y pantalla de boot en terminal
+   V1.5 — FULL COHERENCE: player, shop, V2 button,
+   wall, dedications modal and boot screen in terminal style
    ============================================================ */
 
-/* reproductor: mini panel de terminal */
+/* player: terminal mini panel */
 #now-playing {
   gap: 10px; padding: 7px 10px 7px 8px;
   border: 1px solid var(--an-line); border-radius: 4px;
@@ -1633,7 +1633,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
 .nw-btn:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 rgba(0, 0, 0, .5); }
 .nw-btn svg { width: 14px; height: 14px; }
 
-/* tienda: boton cuadrado de terminal */
+/* shop: square terminal button */
 .shop {
   border: 1px solid var(--an-line); border-radius: 4px;
   background:
@@ -1662,7 +1662,7 @@ html.mini #now-playing:not(:hover) .nw-text { margin-left: 0; opacity: 1; visibi
   animation: none;
 }
 
-/* boton V2: prompt de terminal */
+/* V2 button: terminal prompt */
 .v2-btn {
   padding: 11px 18px; gap: 9px;
   border: 2px solid var(--an-accent); border-radius: 4px;
@@ -1721,7 +1721,7 @@ html.mini .v2-mini {
 }
 html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px; letter-spacing: 0; }
 
-/* muro: panel de log con notas-ticket */
+/* wall: log panel with ticket notes */
 .wall {
   margin-top: 28px; padding: 20px 22px 26px;
   border: 1px solid var(--an-line); border-radius: 4px;
@@ -1791,13 +1791,13 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
   font-size: 13px; line-height: 1.45; color: var(--an-bright);
 }
 
-/* modal de dedicatorias: dialogo de terminal */
-#dedi-overlay {
+/* dedications modal: terminal dialog */
+#letter-overlay {
   background: rgba(2, 8, 14, .84);
   backdrop-filter: blur(3px);
 }
-:root.v2 #dedi-overlay { background: rgba(12, 4, 3, .86); }
-#dedi-modal {
+:root.v2 #letter-overlay { background: rgba(12, 4, 3, .86); }
+#letter-modal {
   width: min(540px, 92vw); max-height: min(620px, 84vh);
   transform: translate(-50%, -44%) scale(.94);
   border: 2px solid var(--an-accent); border-radius: 4px;
@@ -1811,73 +1811,73 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
     8px 8px 0 rgba(0, 0, 0, .55),
     0 0 44px rgba(var(--ac), .32);
 }
-#dedi-modal.show { transform: translate(-50%, -50%) rotate(0deg) scale(1); }
-#dedi-modal .tape { display: none; }
-.dedi-header {
+#letter-modal.show { transform: translate(-50%, -50%) rotate(0deg) scale(1); }
+#letter-modal .tape { display: none; }
+.letter-header {
   padding: 18px 20px 14px; gap: 14px;
   border-bottom: 1px dashed var(--an-line);
 }
-.dedi-avatar-frame {
+.letter-avatar-frame {
   width: 54px; height: 54px; border-radius: 3px;
   border: 1px solid var(--an-accent);
   box-shadow: 0 0 12px rgba(var(--ac), .25);
   background: rgba(var(--ac), .12);
 }
-.dedi-fallback {
+.letter-fallback {
   color: var(--an-accent); font-family: var(--f-pixel); font-size: 16px;
 }
-.dedi-name {
+.letter-name {
   font-family: var(--f-pixel); font-size: 13px; line-height: 1.45;
   text-transform: uppercase; letter-spacing: 0;
   color: var(--an-accent); text-shadow: 0 0 8px var(--an-glow);
 }
-.dedi-alias {
+.letter-alias {
   display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   font-family: var(--f-term); font-size: 14px; line-height: 1.3;
   color: var(--an-dim);
 }
-.dedi-alias::before { content: '> '; color: var(--an-green); }
-.dedi-close {
+.letter-alias::before { content: '> '; color: var(--an-green); }
+.letter-close {
   width: 30px; height: 30px; border-radius: 2px;
   border: 1px solid var(--an-line);
   background: transparent; color: var(--an-accent);
   font-family: var(--f-term); font-size: 14px;
   transition: background .2s, color .2s;
 }
-.dedi-close:hover { background: var(--an-accent); color: #03141c; transform: none; }
-.dedi-body { padding: 14px 20px 20px; }
-.dedi-label {
+.letter-close:hover { background: var(--an-accent); color: #03141c; transform: none; }
+.letter-body { padding: 14px 20px 20px; }
+.letter-label {
   height: 20px; line-height: 20px; margin-bottom: 8px;
   font-family: var(--f-term); font-size: 12px; letter-spacing: 1px;
   text-transform: uppercase; color: var(--an-green);
 }
-.dedi-body.typing .dedi-label { opacity: .9; }
-#dedi-text {
+.letter-body.typing .letter-label { opacity: .9; }
+#letter-text {
   font-family: var(--f-term); font-weight: 400; font-size: 15px;
   line-height: 1.7; letter-spacing: .2px; color: var(--an-bright);
 }
-#dedi-text::before { content: '> '; color: var(--an-green); }
-#dedi-text::after {
+#letter-text::before { content: '> '; color: var(--an-green); }
+#letter-text::after {
   content: ''; display: inline-block; width: 7px; height: .95em; margin-left: 2px;
   vertical-align: text-bottom; background: var(--an-green);
   animation: caret .9s steps(1) infinite;
 }
-#dedi-text .ch.on { animation: inkDry .9s ease-out; }
+#letter-text .ch.on { animation: inkDry .9s ease-out; }
 @keyframes inkDry {
   0%   { opacity: 0; color: var(--an-accent); text-shadow: 0 0 14px var(--an-glow); }
   25%  { opacity: 1; color: var(--an-accent); text-shadow: 0 0 10px var(--an-glow); }
   100% { opacity: 1; color: var(--an-bright); text-shadow: 0 0 0 transparent; }
 }
-#dedi-text .ch.pen::after {
+#letter-text .ch.pen::after {
   content: '\258C'; position: absolute; left: 100%; top: 0;
   font-size: 13px; line-height: 1; color: var(--an-green);
   text-shadow: 0 0 8px rgba(125, 255, 176, .5);
 }
-.dedi-foot {
+.letter-foot {
   padding: 12px 20px 16px;
   border-top: 1px dashed var(--an-line);
 }
-.dedi-foot-note {
+.letter-foot-note {
   font-family: var(--f-term); font-size: 12px; letter-spacing: .5px;
   color: var(--an-dim); opacity: .9;
 }
@@ -1905,7 +1905,7 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
 .home-btn .window-l { fill: var(--an-warn); }
 .home-btn.empty { opacity: .45; filter: saturate(.4); }
 
-/* pantalla de boot: terminal V2 */
+/* boot screen: V2 terminal */
 #boot {
   background:
     repeating-linear-gradient(to bottom, transparent 0 2px, rgba(0, 0, 0, .16) 2px 4px),
@@ -1958,22 +1958,22 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
   .note-name { font-size: 9px; }
   .note-alias, .note-text { font-size: 12px; }
   .v2-btn { font-size: 13px; padding: 9px 13px; gap: 7px; }
-  .dedi-header { padding: 14px 14px 12px; gap: 10px; }
-  .dedi-avatar-frame { width: 46px; height: 46px; }
-  .dedi-body { padding: 12px 14px 16px; }
-  .dedi-foot { padding: 10px 14px 14px; }
-  .dedi-name { font-size: 11px; }
-  .dedi-foot-note { font-size: 11px; }
-  #dedi-text { font-size: 14px; line-height: 1.65; }
+  .letter-header { padding: 14px 14px 12px; gap: 10px; }
+  .letter-avatar-frame { width: 46px; height: 46px; }
+  .letter-body { padding: 12px 14px 16px; }
+  .letter-foot { padding: 10px 14px 14px; }
+  .letter-name { font-size: 11px; }
+  .letter-foot-note { font-size: 11px; }
+  #letter-text { font-size: 14px; line-height: 1.65; }
   .home-btn { font-size: 12px; padding: 7px 10px; gap: 6px; }
   .home-btn svg { width: 22px; height: 22px; }
 }
 
 
 /* ============================================================
-   V1.6 — FRIENDS COMO VENTANA DE VIM/NEOVIM
-   (tabline de buffers, árbol con numeros de linea, cursorline,
-    statusline, linea de comandos y tildes de buffer vacio)
+   V1.6 — FRIENDS AS A VIM/NEOVIM WINDOW
+   (buffer tabline, tree with line numbers, cursorline,
+    statusline, command line and empty-buffer tildes)
    ============================================================ */
 .window .friends-panel {
   inset: 8px; z-index: 50;
@@ -2000,7 +2000,7 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
   opacity: 1; transform: none; transition: none;
 }
 
-/* tabline de buffers */
+/* buffer tabline */
 .window .fp-tabline {
   display: flex; align-items: center; gap: 8px; flex-shrink: 0;
   height: 28px; padding-right: 10px;
@@ -2027,7 +2027,7 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 
-/* cabecera del explorador */
+/* explorer header */
 .window .fp-head {
   display: flex; align-items: center; gap: 10px; flex-shrink: 0;
   padding: 12px 14px 4px;
@@ -2060,7 +2060,7 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
 }
 .window .fp-note::before { content: '# '; color: var(--an-green); }
 
-/* buffer: lista de amigos */
+/* buffer: friends list */
 .window .fp-body { flex: 1; min-height: 0; display: flex; padding: 0 6px 4px 2px; }
 .window .friends-inner {
   flex: 1; min-height: 0;
@@ -2199,7 +2199,7 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
 }
 .window .fp-pos { color: var(--an-accent); }
 
-/* linea de comandos */
+/* command line */
 .window .fp-cmdline {
   flex-shrink: 0; display: flex; align-items: center; gap: 4px;
   height: 30px; padding: 0 10px;
@@ -2270,11 +2270,11 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
 
 
 /* ============================================================
-   V1.7 — DEDICATORIA COMO VENTANA DE VIM
-   (tabline, buffer con numeros de linea y tildes, statusline
-    y linea de comandos con el boton de visitar)
+   V1.7 — DEDICATION AS A VIM WINDOW
+   (tabline, buffer with line numbers and tildes, statusline
+    and command line with the visit button)
    ============================================================ */
-#dedi-modal {
+#letter-modal {
   width: min(500px, 92vw);
   height: min(460px, 80vh);
   max-height: none;
@@ -2293,170 +2293,170 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
     8px 8px 0 rgba(0, 0, 0, .55),
     0 0 44px rgba(var(--ac), .32);
 }
-#dedi-modal.show { transform: translate(-50%, -50%) rotate(0deg) scale(1); }
+#letter-modal.show { transform: translate(-50%, -50%) rotate(0deg) scale(1); }
 
 /* tabline */
-.dedi-tabline {
+.letter-tabline {
   display: flex; align-items: center; gap: 8px; flex-shrink: 0;
   height: 28px; padding-right: 10px;
   background: rgba(0, 0, 0, .42);
   border-bottom: 1px solid var(--an-line);
   font-family: var(--f-term); font-size: 12px; letter-spacing: .5px;
 }
-.dedi-tab {
+.letter-tab {
   display: inline-flex; align-items: center; gap: 7px;
   height: 100%; padding: 0 12px;
   background: var(--an-accent); color: #03141c;
   text-transform: lowercase;
   box-shadow: 3px 0 0 rgba(0, 0, 0, .45);
 }
-.dedi-tab i { font-style: normal; opacity: .65; }
-.dedi-tab b { font-weight: 400; }
-.dedi-tab em { font-style: normal; font-size: 9px; animation: termBlink 1.6s steps(1) infinite; }
-.dedi-tab-path {
+.letter-tab i { font-style: normal; opacity: .65; }
+.letter-tab b { font-weight: 400; }
+.letter-tab em { font-style: normal; font-size: 9px; animation: termBlink 1.6s steps(1) infinite; }
+.letter-tab-path {
   margin-left: auto; min-width: 0;
   color: var(--an-dim); opacity: .8;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 
-/* cabecera */
-.dedi-header {
+/* header */
+.letter-header {
   flex-shrink: 0; padding: 12px 14px 10px; gap: 12px;
   border-bottom: 1px solid var(--an-line);
 }
-.dedi-avatar-frame {
+.letter-avatar-frame {
   width: 42px; height: 42px; border-radius: 2px;
   border: 1px solid var(--an-accent);
   background: rgba(var(--ac), .12);
   box-shadow: 0 0 12px rgba(var(--ac), .25);
 }
-.dedi-fallback {
+.letter-fallback {
   font-family: var(--f-pixel); font-size: 13px; color: var(--an-accent);
 }
-.dedi-name {
+.letter-name {
   font-family: var(--f-pixel); font-size: 12px; line-height: 1.5; margin: 0;
   text-transform: uppercase; letter-spacing: 0;
   color: var(--an-accent); text-shadow: 0 0 8px var(--an-glow);
 }
-.dedi-alias {
+.letter-alias {
   display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   font-family: var(--f-term); font-style: normal; font-size: 13px; line-height: 1.35;
   color: var(--an-dim); overflow-wrap: normal;
   -webkit-line-clamp: unset; -webkit-box-orient: initial;
 }
-.dedi-alias::before { content: '> '; color: var(--an-green); }
-.dedi-close {
+.letter-alias::before { content: '> '; color: var(--an-green); }
+.letter-close {
   width: 26px; height: 26px; border-radius: 2px;
   border: 1px solid var(--an-line); background: transparent; color: var(--an-accent);
 }
-.dedi-close:hover { transform: none; background: var(--an-accent); color: #03141c; }
-.dedi-close svg { width: 12px; height: 12px; }
+.letter-close:hover { transform: none; background: var(--an-accent); color: #03141c; }
+.letter-close svg { width: 12px; height: 12px; }
 
-/* linea de aviso, como comentario del buffer */
-.dedi-label {
+/* hint line, like a buffer comment */
+.letter-label {
   flex-shrink: 0; height: auto; margin: 0; padding: 8px 14px 0;
   font-family: var(--f-term); font-style: normal; font-size: 12px; line-height: 1.5;
   letter-spacing: .5px; color: var(--an-green); opacity: 1; text-transform: none;
 }
-.dedi-label::before { content: '# '; opacity: .7; }
+.letter-label::before { content: '# '; opacity: .7; }
 
 /* buffer */
-.dedi-body {
+.letter-body {
   display: flex; align-items: flex-start; gap: 12px;
   padding: 8px 14px 14px; flex: 1; min-height: 0;
   overflow-y: auto; overflow-x: hidden;
   scrollbar-width: thin; scrollbar-color: rgba(var(--ac), .5) transparent;
   font-family: var(--f-term);
 }
-.dedi-body.typing { cursor: pointer; }
-.dedi-gutter {
+.letter-body.typing { cursor: pointer; }
+.letter-gutter {
   flex-shrink: 0; min-width: 22px; text-align: right;
   font-family: var(--f-term); font-size: 12px; line-height: var(--dlh);
   color: var(--an-dim); opacity: .75; user-select: none;
 }
-.dedi-gutter .dg-t { opacity: .45; }
-#dedi-text {
+.letter-gutter .dg-t { opacity: .45; }
+#letter-text {
   flex: 1; min-width: 0;
   font-family: var(--f-term); font-weight: 400; font-size: 15px;
   line-height: var(--dlh); letter-spacing: .2px; color: var(--an-bright);
   white-space: pre-wrap; overflow-wrap: anywhere;
 }
-#dedi-text::before { content: none; }
-#dedi-text::after {
+#letter-text::before { content: none; }
+#letter-text::after {
   content: ''; display: inline-block; width: 7px; height: .95em; margin-left: 2px;
   vertical-align: text-bottom; background: var(--an-green);
   animation: caret .9s steps(1) infinite;
 }
-.dedi-body.typing #dedi-text::after { display: none; }
-#dedi-text .ch { opacity: 0; }
-#dedi-text .ch.on { opacity: 1; animation: inkDry .9s ease-out; }
-#dedi-text .ch.pen { position: relative; }
-#dedi-text .ch.pen::after {
+.letter-body.typing #letter-text::after { display: none; }
+#letter-text .ch { opacity: 0; }
+#letter-text .ch.on { opacity: 1; animation: inkDry .9s ease-out; }
+#letter-text .ch.pen { position: relative; }
+#letter-text .ch.pen::after {
   content: '\258C'; position: absolute; left: 100%; top: 0;
   font-size: 13px; line-height: 1; color: var(--an-green);
   text-shadow: 0 0 8px rgba(125, 255, 176, .5); pointer-events: none;
 }
 
 /* statusline */
-.dedi-status {
+.letter-status {
   flex-shrink: 0; display: flex; align-items: stretch; height: 24px;
   border-top: 1px solid var(--an-line);
   background: rgba(0, 0, 0, .45);
   font-family: var(--f-term); font-size: 11px; letter-spacing: .5px;
   color: var(--an-dim); white-space: nowrap; overflow: hidden;
 }
-.dedi-mode {
+.letter-mode {
   display: flex; align-items: center; padding: 0 10px;
   background: var(--an-accent); color: #03141c; letter-spacing: 1px;
 }
-.dedi-branch {
+.letter-branch {
   display: flex; align-items: center; padding: 0 9px;
   background: rgba(var(--ac), .14); color: var(--an-accent);
   border-right: 1px solid var(--an-line);
 }
-.dedi-file {
+.letter-file {
   display: flex; align-items: center; padding: 0 10px;
   color: var(--an-bright); text-transform: lowercase;
 }
-.dedi-file::before { content: '● '; color: var(--an-green); font-size: 9px; margin-right: 6px; }
-.dedi-spacer { flex: 1; }
-.dedi-enc, .dedi-pos {
+.letter-file::before { content: '● '; color: var(--an-green); font-size: 9px; margin-right: 6px; }
+.letter-spacer { flex: 1; }
+.letter-enc, .letter-pos {
   display: flex; align-items: center; padding: 0 10px;
   border-left: 1px solid var(--an-line);
 }
-.dedi-pos { color: var(--an-accent); }
+.letter-pos { color: var(--an-accent); }
 
-/* linea de comandos: visitar su space */
-.dedi-foot {
+/* command line: visit their space */
+.letter-foot {
   flex-shrink: 0; display: flex; align-items: center; justify-content: flex-start; gap: 6px;
   height: 32px; padding: 0 10px;
   border-top: 1px solid var(--an-line);
   background: rgba(0, 0, 0, .3);
 }
-.dedi-prompt {
+.letter-prompt {
   font-family: var(--f-term); font-size: 14px; line-height: 1; color: var(--an-green);
   text-shadow: 0 0 8px rgba(125, 255, 176, .5);
 }
-.dedi-foot .home-btn {
+.letter-foot .home-btn {
   margin: 0; padding: 3px 8px; gap: 6px;
   border: 0; border-radius: 2px; background: transparent; box-shadow: none;
   color: var(--an-accent); text-shadow: 0 0 8px var(--an-glow);
   font-family: var(--f-term); font-style: normal; font-weight: 400;
   font-size: 12px; letter-spacing: .5px; text-transform: uppercase;
 }
-.dedi-foot .home-btn::before { content: none; }
-.dedi-foot .home-btn::after {
+.letter-foot .home-btn::before { content: none; }
+.letter-foot .home-btn::after {
   content: '\258C'; margin-left: 3px; color: var(--an-green);
   animation: caret .9s steps(1) infinite;
 }
-.dedi-foot .home-btn.empty::after { content: none; }
-.dedi-foot .home-btn:hover {
+.letter-foot .home-btn.empty::after { content: none; }
+.letter-foot .home-btn:hover {
   transform: none; background: rgba(var(--ac), .16);
   color: var(--an-bright); box-shadow: none;
 }
-.dedi-foot .home-btn:active { transform: none; }
-.dedi-foot .home-btn svg { width: 16px; height: 16px; }
-.dedi-foot-note {
+.letter-foot .home-btn:active { transform: none; }
+.letter-foot .home-btn svg { width: 16px; height: 16px; }
+.letter-foot-note {
   margin-left: auto; max-width: 55%;
   font-family: var(--f-term); font-size: 11px;
   color: var(--an-dim); opacity: .85;
@@ -2464,34 +2464,34 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
 }
 
 @media (max-width: 640px) {
-  #dedi-modal {
+  #letter-modal {
     --dlh: 23.1px;
     width: min(500px, 94vw);
     height: min(440px, 74vh);
   }
-  .dedi-tabline { height: 26px; font-size: 11px; padding-right: 8px; }
-  .dedi-tab { padding: 0 9px; gap: 5px; }
-  .dedi-tab-path { display: none; }
-  .dedi-header { padding: 10px 10px 8px; gap: 10px; }
-  .dedi-avatar-frame { width: 36px; height: 36px; }
-  .dedi-name { font-size: 10px; }
-  .dedi-alias { font-size: 12px; }
-  .dedi-label { padding: 6px 10px 0; font-size: 11px; }
-  .dedi-body { padding: 6px 10px 10px; gap: 9px; }
-  #dedi-text { font-size: 14px; }
-  .dedi-enc { display: none; }
-  .dedi-status { height: 22px; font-size: 10px; letter-spacing: 0; }
-  .dedi-mode { padding: 0 7px; }
-  .dedi-branch, .dedi-file, .dedi-pos { padding: 0 6px; }
-  .dedi-foot { height: 30px; padding: 0 8px; }
-  .dedi-foot .home-btn { font-size: 11px; }
-  .dedi-foot-note { font-size: 10px; }
+  .letter-tabline { height: 26px; font-size: 11px; padding-right: 8px; }
+  .letter-tab { padding: 0 9px; gap: 5px; }
+  .letter-tab-path { display: none; }
+  .letter-header { padding: 10px 10px 8px; gap: 10px; }
+  .letter-avatar-frame { width: 36px; height: 36px; }
+  .letter-name { font-size: 10px; }
+  .letter-alias { font-size: 12px; }
+  .letter-label { padding: 6px 10px 0; font-size: 11px; }
+  .letter-body { padding: 6px 10px 10px; gap: 9px; }
+  #letter-text { font-size: 14px; }
+  .letter-enc { display: none; }
+  .letter-status { height: 22px; font-size: 10px; letter-spacing: 0; }
+  .letter-mode { padding: 0 7px; }
+  .letter-branch, .letter-file, .letter-pos { padding: 0 6px; }
+  .letter-foot { height: 30px; padding: 0 8px; }
+  .letter-foot .home-btn { font-size: 11px; }
+  .letter-foot-note { font-size: 10px; }
 }
 
 
 /* ============================================================
-   V1.7 — VENTANA PRINCIPAL CON TABLINE DE TERMINAL
-   (misma barra de buffers que Friends y la dedicatoria)
+   V1.7 — MAIN WINDOW WITH TERMINAL TABLINE
+   (same buffer bar as Friends and the dedication)
    ============================================================ */
 .window .checker { display: none; }
 .window .titlebar {
@@ -2543,7 +2543,7 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
   .window .tb-live { margin-left: auto; font-size: 10px; padding: 1px 6px; letter-spacing: .5px; }
 }
 
-/* V1.7.1 — pista en la cmdline de Friends cuando no hay muro */
+/* V1.7.1 — hint in the Friends cmdline when there is no wall */
 .window .fp-cmd-hint {
   padding: 3px 6px;
   font-family: var(--f-term); font-size: 12px;
@@ -2556,7 +2556,7 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
 }
 
 /* ============================================================
-   V1.8 — PANTALLA CRT (perfil)
+   V1.8 — CRT SCREEN (profile)
    ============================================================ */
 .crt {
   position: fixed; inset: 0; z-index: 800; pointer-events: none;

@@ -2,7 +2,7 @@ if (location.protocol === 'file:') {
   document.addEventListener('DOMContentLoaded', () => {
     const p = document.createElement('p');
     p.className = 'load-error';
-    p.textContent = 'Esta página necesita un servidor para cargar sus datos. Ábrela con Live Server o desde tu hosting.';
+    p.textContent = 'This page needs a server to load its data. Open it with Live Server or from your hosting.';
     document.body.append(p);
   });
 }

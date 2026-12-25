@@ -30,5 +30,5 @@ export function fillTexts(data) {
 
 export function showLoadError(err) {
   console.error(err);
-  document.body.append(mk('p', 'load-error', 'No se pudieron cargar los datos: ' + err.message));
+  document.body.append(mk('p', 'load-error', 'Could not load the data: ' + err.message));
 }

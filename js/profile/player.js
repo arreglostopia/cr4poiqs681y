@@ -14,7 +14,7 @@ function update() {
   const playing = !!a && !a.paused && !a.ended;
   $('now-playing').classList.toggle('paused', !playing);
   $('nw-state').textContent = playing ? texts.playing : texts.paused;
-  $('nw-btn').setAttribute('aria-label', playing ? 'Pausar' : 'Reproducir');
+  $('nw-btn').setAttribute('aria-label', playing ? 'Pause' : 'Play');
   if (!a) return;
   const { duration, currentTime } = a;
   if (isFinite(duration) && duration > 0) {

@@ -1,29 +1,29 @@
 [
   {
-    "nombre": "Amigo 1",
-    "nick": "TU_AMIGO_1",
-    "destacado": true,
-    "alias": "Mi hermano",
+    "name": "Friend 1",
+    "nick": "FRIEND_1",
+    "featured": true,
+    "alias": "My brother",
     "avatar": "",
-    "dedicatoria": "Aquí va la dedicatoria de ejemplo de tu amigo. Cuenta cómo os conocisteis, alguna anécdota o lo que quieras decirle.\n\nEdita este texto en data/friends.json y cambia su nombre, apodo y enlace por los de tu amigo de verdad. ⚡",
-    "web": "https://xat.me/TU_AMIGO_1"
+    "dedication": "Your friend's sample dedication goes here. Tell how you met, a funny story or whatever you want to say to them.\n\nEdit this text in data/friends.json and replace their name, alias and link with your real friend's. ⚡",
+    "web": "https://xat.me/FRIEND_1"
   },
   {
-    "nombre": "Amigo 2",
-    "nick": "TU_AMIGO_2",
-    "destacado": true,
-    "alias": "Compañero de partidas",
+    "name": "Friend 2",
+    "nick": "FRIEND_2",
+    "featured": true,
+    "alias": "Player two",
     "avatar": "",
-    "dedicatoria": "Dedicatoria de ejemplo para tu segundo amigo. Podéis poner vuestro apodo interno, una broma que solo entendáis vosotros o un recuerdo que os haga gracia.\n\nBorra este ejemplo o edítalo a tu gusto en data/friends.json. ⚡",
-    "web": "https://xat.me/TU_AMIGO_2"
+    "dedication": "Sample dedication for your second friend. Put your inside nickname, a joke only the two of you understand, or a memory that always makes you laugh.\n\nDelete this sample or edit it to taste in data/friends.json. ⚡",
+    "web": "https://xat.me/FRIEND_2"
   },
   {
-    "nombre": "Amigo 3",
-    "nick": "TU_AMIGO_3",
-    "destacado": true,
-    "alias": "Socio de noches",
+    "name": "Friend 3",
+    "nick": "FRIEND_3",
+    "featured": true,
+    "alias": "Night owl",
     "avatar": "",
-    "dedicatoria": "Tercera dedicatoria de ejemplo: ideal para ese amigo con el que siempre estás en xat hasta tarde.\n\nSustituye el texto y el enlace del botón «visitar su space» en data/friends.json. ⚡",
-    "web": "https://xat.me/TU_AMIGO_3"
+    "dedication": "Third sample dedication: perfect for that friend you're always on xat with until late.\n\nReplace the text and the link behind the 'visit their space' button in data/friends.json. ⚡",
+    "web": "https://xat.me/FRIEND_3"
   }
 ]

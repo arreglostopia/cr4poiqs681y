@@ -9,7 +9,7 @@
   "button": "Enter",
   "hint": "press enter",
   "volume": 0.8,
-  "profilePage": "perfil.html",
+  "profilePage": "profile.html",
   "particles": [
     "·",
     "0",

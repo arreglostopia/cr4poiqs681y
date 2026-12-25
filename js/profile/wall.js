@@ -19,7 +19,7 @@ function note(friend, index, n) {
     img.src = friend.avatar;
     avatar.appendChild(img);
   }
-  el.append(avatar, mk('span', 'note-name', friend.nombre), mk('span', 'note-alias', friend.alias), mk('span', 'note-text', friend.dedicatoria));
+  el.append(avatar, mk('span', 'note-name', friend.name), mk('span', 'note-alias', friend.alias), mk('span', 'note-text', friend.dedication));
   el.addEventListener('click', e => { burstFrom(el, e); openLetter(index); });
   return el;
 }
@@ -35,18 +35,18 @@ export function buildWall(friends, visible) {
 
   let n = 0;
   friends.forEach((f, index) => {
-    if (f.oculto) return;
+    if (f.hidden) return;
     const el = note(f, index, n++);
     $('wall-grid').appendChild(el);
     seen.observe(el);
   });
   $('wall-count').textContent = n;
-  $('muro').hidden = !n;
+  $('wall').hidden = !n;
   $('fp-wall').hidden = !n;
   const hint = $('fp-cmd-hint');
   if (hint) hint.hidden = !!n;
   $('fp-wall').addEventListener('click', () => {
     if (isPanelOpen()) togglePanel();
-    $('muro').scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth' });
+    $('wall').scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth' });
   });
 }

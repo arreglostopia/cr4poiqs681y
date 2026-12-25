@@ -1,5 +1,5 @@
 {
-  "pageTitle": "Johan — perfil",
+  "pageTitle": "Johan — profile",
   "id": "1293320308",
   "windowTitle": "profile",
   "status": "online",
@@ -20,7 +20,7 @@
     "·"
   ],
   "shop": {
-    "title": "Mi xatspace",
+    "title": "My xatspace",
     "subtitle": "xat.me/ChocolateHell ↗",
     "url": "https://xat.me/ChocolateHell"
   },
@@ -28,7 +28,7 @@
     "v1": {
       "name": "V1.0",
       "short": "V1",
-      "switchLabel": "activar V2.0",
+      "switchLabel": "activate V2.0",
       "avatar": "assets/img/avatar-v1.jpg",
       "caption": "JOHAN ⚡",
       "cover": "assets/img/cover-v1.jpg",
@@ -47,7 +47,7 @@
         },
         {
           "icon": "†",
-          "label": "Gamer nocturno"
+          "label": "Night gamer"
         },
         {
           "icon": "☠",
@@ -94,7 +94,7 @@
     "v2": {
       "name": "V2.0",
       "short": "V2",
-      "switchLabel": "volver a V1.0",
+      "switchLabel": "back to V1.0",
       "avatar": "assets/img/avatar-v2.jpg",
       "caption": "JOHAN ✦",
       "cover": "assets/img/cover-v2.jpg",
@@ -161,7 +161,7 @@
   "switchBadge": "NEW",
   "boot": {
     "logo": "V2.0",
-    "skip": "toca para saltar",
+    "skip": "tap to skip",
     "lines": [
       "booting V2.0 ...",
       "loading memories ........ ok",
@@ -180,22 +180,22 @@
   "letters": {
     "msPerChar": 45,
     "maxSeconds": 28,
-    "hint": "toca para leer todo ⚡",
-    "visit": "visitar su space",
-    "noPage": "aún sin casita",
-    "noPageNote": "todavía no hay página"
+    "hint": "tap to read it all ⚡",
+    "visit": "visit their space",
+    "noPage": "no home yet",
+    "noPageNote": "no page yet"
   },
   "friendsPanel": {
     "button": "Friends",
     "title": "friends",
-    "note": "Dedicatorias ⚡",
-    "cmd": "selecciona un amigo",
-    "wallLink": "ver el muro completo ↓",
-    "error": "no se pudieron cargar las dedicatorias :("
+    "note": "Dedications ⚡",
+    "cmd": "select a friend",
+    "wallLink": "view the full wall ↓",
+    "error": "couldn't load the dedications :("
   },
   "wall": {
     "show": false,
-    "title": "el muro",
-    "subtitle": "dedicatorias · toca una para leerla ⚡"
+    "title": "the wall",
+    "subtitle": "dedications · tap one to read it ⚡"
   }
 }
