@@ -145,7 +145,9 @@ Para cambiar los recursos:
   original, y se reemplazaron por marcadores, imágenes propias y música de demo. Si lo publicas, está
   bien dar crédito a la creadora original por la base del diseño.
 - **Fuentes:** Rock Salt, Caveat, Cormorant Garamond y Pinyon Script, incrustadas como `.woff2`
-  (Google Fonts, licencia SIL Open Font License).
+  (Google Fonts, licencia SIL Open Font License). El interior terminal de la V1.2 usa además
+  **Press Start 2P**, **VT323** y **Share Tech Mono** (también OFL; sus licencias están en
+  `assets/fonts/OFL-*.txt`).
 - **Imágenes y música de demo:** avatar/portada generados para este proyecto y las pistas
   «Neon Circuit» y «Ember Drive», sintetizadas como loops instrumentales para que las reemplaces por
   tus propias canciones.
@@ -159,11 +161,12 @@ Para cambiar los recursos:
 
 ## 6. Versiones
 
-Este proyecto está versionado con git para conservar la versión original mientras se prueba la nueva distribución:
+Este proyecto está versionado con git para conservar todas las etapas:
 
-- `main` y la etiqueta `v1.0-azul` → **V1.0**, distribución original en dos columnas (vertical).
-- `diseno-collage` → **V1.1**, misma estética y funciones, pero con la distribución tipo collage: contenido a la izquierda, polaroid grande a la derecha, reproductor arriba-izquierda, tienda arriba-derecha, marquee inclinado abajo y botón V2 abajo-derecha.
+- `main` + etiqueta `v1.0-azul` → **V1.0**, distribución original en dos columnas (vertical).
+- Etiqueta `v1.1-collage` → **V1.1**, distribución tipo collage: contenido a la izquierda, polaroid grande a la derecha, reproductor arriba-izquierda, tienda arriba-derecha, marquee inclinado abajo y botón V2 abajo-derecha.
+- Rama `diseno-collage` + etiqueta `v1.2-terminal` → **V1.2**, mismo collage pero con el interior de la ventana en estilo terminal híbrido: textos grandes en fuente píxel/CRT (`Press Start 2P`, `VT323`), etiquetas en `Share Tech Mono` y paleta ANSI por tema (cian/azul en V1, rojo/ámbar en V2). La polaroid, la portada y el fondo conservan su estilo artesanal.
 
-Para volver a la versión anterior: `git checkout main`. Para regresar a la nueva: `git checkout diseno-collage`.
+Para volver a cualquier etapa: `git checkout v1.0-azul`, `git checkout v1.1-collage` o `git checkout diseno-collage`.
 
 Si publicas en GitHub Pages, sube la rama que quieras mostrar (o haz merge de `diseno-collage` en `main` cuando estés conforme).
