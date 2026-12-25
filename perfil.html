@@ -12,8 +12,8 @@
 <link rel="preload" href="assets/fonts/share-tech-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/profile.json" as="fetch" crossorigin>
 <link rel="preload" href="data/friends.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="css/fonts.css?v=1.6.1">
-<link rel="stylesheet" href="css/profile.css?v=1.6.1">
+<link rel="stylesheet" href="css/fonts.css?v=1.7">
+<link rel="stylesheet" href="css/profile.css?v=1.7">
 <link rel="modulepreload" href="js/shared/dom.js">
 <link rel="modulepreload" href="js/shared/effects.js">
 <link rel="modulepreload" href="js/profile/card.js">
@@ -28,7 +28,7 @@
 <link rel="modulepreload" href="js/profile/boot.js">
 <link rel="modulepreload" href="js/profile/glitch.js">
 <script src="js/shared/check-server.js"></script>
-<script type="module" src="js/profile/main.js?v=1.6.1"></script>
+<script type="module" src="js/profile/main.js?v=1.7"></script>
 </head>
 <body>
 
@@ -102,10 +102,9 @@
 
 <main class="window">
   <div class="pulse" id="pulse"></div>
-  <div class="checker"></div>
   <div class="titlebar">
-    <div class="dots"><i></i><i></i><i></i></div>
-    <span class="tb-title" data-t="windowTitle"></span>
+    <span class="tb-tab"><i>1</i><b class="tb-title" data-t="windowTitle"></b><em>●</em></span>
+    <span class="tb-path" id="tb-path"></span>
     <span class="tb-live" data-t="status"></span>
   </div>
 

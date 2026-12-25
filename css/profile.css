@@ -2488,3 +2488,58 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
   .dedi-foot-note { font-size: 10px; }
 }
 
+
+/* ============================================================
+   V1.7 — VENTANA PRINCIPAL CON TABLINE DE TERMINAL
+   (misma barra de buffers que Friends y la dedicatoria)
+   ============================================================ */
+.window .checker { display: none; }
+.window .titlebar {
+  display: flex; align-items: center; gap: 10px;
+  height: 30px; padding: 0 10px 0 0;
+  border-radius: 21px 21px 0 0;
+  border-bottom: 1px solid var(--an-line);
+  background: rgba(0, 0, 0, .42);
+  overflow: hidden;
+  font-family: var(--f-term); font-size: 12px; letter-spacing: .5px;
+}
+.window .tb-tab {
+  display: inline-flex; align-items: center; gap: 7px;
+  height: 100%; padding: 0 12px;
+  background: var(--an-accent); color: #03141c;
+  text-transform: lowercase;
+  box-shadow: 3px 0 0 rgba(0, 0, 0, .45);
+}
+.window .tb-tab i { font-style: normal; opacity: .65; }
+.window .tb-tab em { font-style: normal; font-size: 9px; animation: termBlink 1.6s steps(1) infinite; }
+.window .tb-title {
+  position: static; left: auto; top: auto; transform: none;
+  font-family: var(--f-term); font-weight: 400; font-size: 12px;
+  line-height: 1; letter-spacing: .5px; text-transform: lowercase;
+  color: #03141c; opacity: 1; text-shadow: none;
+  white-space: nowrap;
+}
+.window .tb-path {
+  margin-left: auto; min-width: 0;
+  color: var(--an-dim); opacity: .8;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.window .tb-live {
+  margin-left: 0; flex-shrink: 0;
+  font-family: var(--f-term); font-style: normal; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1px; line-height: 1.2;
+  color: var(--an-green);
+  padding: 2px 7px;
+  border: 1px solid rgba(125, 255, 176, .55); border-radius: 2px;
+  background: rgba(125, 255, 176, .08);
+  text-shadow: 0 0 8px rgba(125, 255, 176, .45);
+}
+
+@media (max-width: 640px) {
+  .window .titlebar { height: 28px; padding: 0 8px 0 0; gap: 8px; font-size: 11px; }
+  .window .tb-tab { padding: 0 9px; gap: 5px; }
+  .window .tb-title { font-size: 11px; }
+  .window .tb-path { display: none; }
+  .window .tb-live { margin-left: auto; font-size: 10px; padding: 1px 6px; letter-spacing: .5px; }
+}
+
