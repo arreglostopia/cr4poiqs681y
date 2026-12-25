@@ -37,7 +37,7 @@ async function enter(home) {
 
   if (REDUCED) {
     frame.addEventListener('load', () => { fire.stop(); showProfile(); }, { once: true });
-    frame.src = home.profilePage;
+    frame.src = home.profilePage + '?v=1.2';
     return;
   }
 
@@ -51,7 +51,7 @@ async function enter(home) {
   glitchNoise.start();
   fire.stop();
   document.body.style.animation = 'glitchShake .1s steps(1) infinite';
-  frame.src = home.profilePage;
+  frame.src = home.profilePage + '?v=1.2';
   await wait(550);
 
   flash.style.background = '#fff';
