@@ -5,17 +5,18 @@
   "title": "ENTER NEXUS",
   "subtitle": "Welcome",
   "tag": "// nexus",
+  "path": "~/nexus",
   "button": "Enter",
   "hint": "press enter",
   "volume": 0.8,
   "profilePage": "perfil.html",
   "particles": [
-    "†",
-    "✕",
-    "⚡",
-    "⋆",
-    "✦",
-    "✕"
+    "·",
+    "0",
+    "1",
+    "+",
+    "·",
+    "·"
   ],
   "trail": [
     "†",

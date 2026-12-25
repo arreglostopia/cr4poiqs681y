@@ -2555,3 +2555,23 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
   .window .fp-cmd-hint { font-size: 11px; }
 }
 
+/* ============================================================
+   V1.8 — PANTALLA CRT (perfil)
+   ============================================================ */
+.crt {
+  position: fixed; inset: 0; z-index: 800; pointer-events: none;
+  background:
+    repeating-linear-gradient(to bottom, transparent 0 3px, rgba(0, 0, 0, .13) 3px 4px),
+    radial-gradient(ellipse at center, transparent 50%, rgba(0, 0, 0, .5) 100%),
+    linear-gradient(135deg, rgba(var(--ac), .05), transparent 30%, transparent 75%, rgba(var(--ro), .04));
+}
+.aurora { opacity: .55; }
+#sparkles { opacity: .55; }
+#now-playing .nw-art { position: relative; overflow: hidden; }
+#now-playing .nw-art::after {
+  content: ''; display: block; position: absolute; inset: 0;
+  width: auto; height: auto; border: 0; border-radius: 0;
+  background: repeating-linear-gradient(to bottom, transparent 0 2px, rgba(0, 0, 0, .24) 2px 4px);
+  pointer-events: none;
+}
+

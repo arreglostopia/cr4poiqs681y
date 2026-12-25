@@ -422,3 +422,57 @@ html.inside .scanlines, html.inside .checker-top, html.inside .corner { display:
   .sub, .ornament, .start-btn { opacity: 1; animation: none; }
 }
 
+/* ============================================================
+   V1.8 — PANTALLA CRT (portada) y tabline de la ventana
+   ============================================================ */
+.aurora { opacity: .55; }
+#sparkles { opacity: .55; }
+.vignette {
+  background:
+    radial-gradient(ellipse at center, transparent 50%, rgba(0, 0, 0, .55) 100%),
+    linear-gradient(135deg, rgba(0, 229, 255, .05), transparent 30%, transparent 75%, rgba(92, 200, 255, .04));
+}
+.scanlines {
+  background: repeating-linear-gradient(to bottom, transparent 0 3px, rgba(0, 0, 0, .13) 3px 4px);
+}
+.win .titlebar {
+  display: flex; align-items: center; gap: 10px;
+  height: 30px; padding: 0 10px 0 0;
+  border-bottom: 1px solid var(--an-line);
+  border-radius: 21px 21px 0 0;
+  background: rgba(0, 0, 0, .42);
+  overflow: hidden;
+  font-family: var(--f-term); font-size: 12px; letter-spacing: .5px;
+}
+.win .tb-tab {
+  display: inline-flex; align-items: center; gap: 7px;
+  height: 100%; padding: 0 12px;
+  background: var(--an-accent); color: #03141c;
+  text-transform: lowercase;
+  box-shadow: 3px 0 0 rgba(0, 0, 0, .45);
+}
+.win .tb-tab i { font-style: normal; opacity: .65; }
+.win .tb-tab em { font-style: normal; font-size: 9px; animation: blink 1.6s steps(1) infinite; }
+.win .tb-title {
+  position: static; left: auto; top: auto; transform: none;
+  font-family: var(--f-term); font-weight: 400; font-size: 12px;
+  line-height: 1; letter-spacing: .5px; text-transform: lowercase;
+  color: #03141c; opacity: 1; text-shadow: none;
+  white-space: nowrap;
+}
+.win .tb-path {
+  margin-left: auto; min-width: 0;
+  color: var(--an-dim); opacity: .8;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.win .tb-live { margin-left: 0; flex-shrink: 0; }
+
+@media (max-width: 560px) {
+  .win .titlebar { height: 28px; padding: 0 8px 0 0; gap: 8px; font-size: 11px; }
+  .win .tb-tab { padding: 0 9px; gap: 5px; }
+  .win .tb-title { font-size: 11px; }
+  .win .tb-path { display: none; }
+  .win .tb-live { margin-left: auto; font-size: 10px; padding: 1px 6px; letter-spacing: .5px; }
+}
+
+
