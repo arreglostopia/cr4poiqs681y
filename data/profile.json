@@ -1,6 +1,6 @@
 {
-  "pageTitle": "TU_ALIAS — perfil",
-  "id": "TU_ID_XAT",
+  "pageTitle": "Johan — perfil",
+  "id": "1293320308",
   "windowTitle": "profile",
   "status": "online",
   "aboutTitle": "about me",
@@ -21,8 +21,8 @@
   ],
   "shop": {
     "title": "Mi xatspace",
-    "subtitle": "xat.me/TU_NICK ↗",
-    "url": "https://xat.me/TU_NICK"
+    "subtitle": "xat.me/ChocolateHell ↗",
+    "url": "https://xat.me/ChocolateHell"
   },
   "versions": {
     "v1": {
@@ -30,7 +30,7 @@
       "short": "V1",
       "switchLabel": "activar V2.0",
       "avatar": "assets/img/avatar-v1.jpg",
-      "caption": "TU_ALIAS ⚡",
+      "caption": "JOHAN ⚡",
       "cover": "assets/img/cover-v1.jpg",
       "music": "assets/audio/music.mp3",
       "song": "Neon Circuit (demo)",
@@ -39,7 +39,7 @@
         "highlight": "chaos",
         "heart": false
       },
-      "scribble": "— TU_ALIAS ✕",
+      "scribble": "— Johan ✕",
       "stickers": [
         {
           "icon": "✕",
@@ -65,7 +65,7 @@
       "card": [
         [
           "alias",
-          "TU_ALIAS"
+          "Johan"
         ],
         [
           "pronouns",
@@ -96,7 +96,7 @@
       "short": "V2",
       "switchLabel": "volver a V1.0",
       "avatar": "assets/img/avatar-v2.jpg",
-      "caption": "TU_ALIAS ✦",
+      "caption": "JOHAN ✦",
       "cover": "assets/img/cover-v2.jpg",
       "music": "assets/audio/music2.mp3",
       "song": "Ember Drive (demo)",
@@ -105,7 +105,7 @@
         "highlight": "problem",
         "heart": false
       },
-      "scribble": "— TU_ALIAS ⚡",
+      "scribble": "— Johan ⚡",
       "stickers": [
         {
           "icon": "✕",
@@ -131,7 +131,7 @@
       "card": [
         [
           "alias",
-          "TU_ALIAS"
+          "Johan"
         ],
         [
           "pronouns",
