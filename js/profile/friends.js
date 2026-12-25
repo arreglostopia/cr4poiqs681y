@@ -16,6 +16,7 @@ export function togglePanel() {
   }
   panel.classList.toggle('open', open);
   panel.setAttribute('aria-hidden', String(!open));
+  document.documentElement.classList.toggle('panel-open', open);
   btn.classList.toggle('open', open);
   (open ? $('fp-close') : btn).focus({ preventScroll: true });
 }

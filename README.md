@@ -156,3 +156,14 @@ Para cambiar los recursos:
   versión carmesí; si el sistema pide movimiento reducido, el cambio es directo.
 - La música empieza al pulsar **Enter** en la portada; el botón de pausa está en el reproductor.
 - `CNAME` no está incluido: si algún día usas dominio propio, añádelo en la carpeta raíz.
+
+## 6. Versiones
+
+Este proyecto está versionado con git para conservar la versión original mientras se prueba la nueva distribución:
+
+- `main` y la etiqueta `v1.0-azul` → **V1.0**, distribución original en dos columnas (vertical).
+- `diseno-collage` → **V1.1**, misma estética y funciones, pero con la distribución tipo collage: contenido a la izquierda, polaroid grande a la derecha, reproductor arriba-izquierda, tienda arriba-derecha, marquee inclinado abajo y botón V2 abajo-derecha.
+
+Para volver a la versión anterior: `git checkout main`. Para regresar a la nueva: `git checkout diseno-collage`.
+
+Si publicas en GitHub Pages, sube la rama que quieras mostrar (o haz merge de `diseno-collage` en `main` cuando estés conforme).
