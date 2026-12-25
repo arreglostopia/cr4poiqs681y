@@ -13,6 +13,7 @@ export function togglePanel() {
     panel.style.setProperty('--ox', b.left + b.width / 2 - p.left + 'px');
     panel.style.setProperty('--oy', b.top + b.height / 2 - p.top + 'px');
     $('friends-inner').scrollTop = 0;
+    requestAnimationFrame(fitTildes);
   }
   panel.classList.toggle('open', open);
   panel.setAttribute('aria-hidden', String(!open));
@@ -46,9 +47,19 @@ function friendItem(friend, index, n) {
 }
 
 function tildes() {
-  const el = mk('div', 'fp-tildes', Array(16).fill('~').join('\n'));
+  const el = mk('div', 'fp-tildes');
   el.setAttribute('aria-hidden', 'true');
   return el;
+}
+
+export function fitTildes() {
+  const inner = $('friends-inner'), til = inner.querySelector('.fp-tildes');
+  if (!til) return;
+  const items = [...inner.querySelectorAll('.friend-item')];
+  const used = items.reduce((n, el) => n + el.offsetHeight, 0);
+  const lh = parseFloat(getComputedStyle(til).lineHeight) || 24;
+  const count = Math.max(0, Math.floor((inner.clientHeight - used - 8) / lh));
+  til.textContent = Array(count).fill('~').join('\n');
 }
 
 export function buildFriends(friends) {
@@ -58,6 +69,7 @@ export function buildFriends(friends) {
   });
   $('friends-inner').replaceChildren(...items, tildes());
   $('fp-count').textContent = items.length;
+  fitTildes();
 }
 
 export function showFriendsError(message) {
@@ -67,4 +79,5 @@ export function showFriendsError(message) {
 export function initFriends() {
   $('friends-btn').addEventListener('click', togglePanel);
   $('fp-close').addEventListener('click', togglePanel);
+  window.addEventListener('resize', () => { if (open) fitTildes(); });
 }

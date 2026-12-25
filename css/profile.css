@@ -109,7 +109,7 @@ button { font: inherit; color: inherit; }
     0 0 50px rgba(var(--ac), .15),
     0 24px 60px rgba(0, 0, 0, .6),
     inset 0 1px 0 rgba(255, 255, 255, .08);
-  animation: windowIn 1.1s cubic-bezier(.16, 1, .3, 1) both;
+  animation: windowIn 1.1s cubic-bezier(.16, 1, .3, 1) backwards;
 }
 @keyframes windowIn {
   from { opacity: 0; transform: translateY(30px) scale(.97); }
@@ -1976,9 +1976,8 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
     statusline, linea de comandos y tildes de buffer vacio)
    ============================================================ */
 .window .friends-panel {
-  inset: auto; left: 18px; bottom: 62px; z-index: 50;
-  width: min(540px, calc(100% - 40px));
-  height: min(404px, calc(100% - 110px));
+  inset: 8px; z-index: 50;
+  width: auto; height: auto;
   padding: 0;
   border: 2px solid var(--an-accent);
   border-radius: 4px;
@@ -2228,19 +2227,16 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
 .window .fp-wall[hidden] { display: none; }
 
 @media (max-width: 820px) {
-  .window .friends-panel {
-    left: 14px; right: 14px; bottom: 58px;
-    width: auto; height: min(400px, calc(100% - 104px));
-    padding: 0;
-  }
+  .window .friends-panel { inset: 8px; padding: 0; }
   .window .fp-body { padding: 0 4px 4px 0; }
 }
 
 @media (max-width: 640px) {
   .window .friends-panel {
     position: fixed;
-    inset: auto 10px 68px 10px;
-    width: auto; height: min(420px, 70vh);
+    inset: 8px;
+    width: auto; height: auto;
+    z-index: 150;
     padding: 0;
   }
   .window .fp-tabline { height: 26px; font-size: 11px; padding-right: 8px; }
@@ -2265,6 +2261,11 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
   .window .fp-enc { display: none; }
   .window .fp-cmdline { height: 28px; padding: 0 8px; font-size: 11px; }
   .window .fp-wall { font-size: 11px; }
+  html.panel-open #now-playing,
+  html.panel-open .shop,
+  html.panel-open .v2-btn { display: none; }
+  html.panel-open .wall { visibility: hidden; }
+  html.panel-open body { overflow: hidden; }
 }
 
 
