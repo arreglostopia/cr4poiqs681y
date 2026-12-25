@@ -43,6 +43,8 @@ export function buildWall(friends, visible) {
   $('wall-count').textContent = n;
   $('muro').hidden = !n;
   $('fp-wall').hidden = !n;
+  const hint = $('fp-cmd-hint');
+  if (hint) hint.hidden = !!n;
   $('fp-wall').addEventListener('click', () => {
     if (isPanelOpen()) togglePanel();
     $('muro').scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth' });

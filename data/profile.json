@@ -189,6 +189,7 @@
     "button": "Friends",
     "title": "friends",
     "note": "Dedicatorias ⚡",
+    "cmd": "selecciona un amigo",
     "wallLink": "ver el muro completo ↓",
     "error": "no se pudieron cargar las dedicatorias :("
   },
