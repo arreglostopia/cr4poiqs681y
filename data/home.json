@@ -1,0 +1,26 @@
+{
+  "pageTitle": "NEXUS",
+  "windowTitle": "✕ welcome ✕",
+  "status": "online",
+  "title": "ENTER NEXUS",
+  "subtitle": "Welcome",
+  "tag": "† enter †",
+  "button": "Enter",
+  "hint": "press enter ✕",
+  "volume": 0.8,
+  "profilePage": "perfil.html",
+  "particles": [
+    "†",
+    "✕",
+    "⚡",
+    "⋆",
+    "✦",
+    "✕"
+  ],
+  "trail": [
+    "†",
+    "✕",
+    "⚡",
+    "⋆"
+  ]
+}

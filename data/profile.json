@@ -1,0 +1,200 @@
+{
+  "pageTitle": "TU_ALIAS — perfil",
+  "id": "TU_ID_XAT",
+  "windowTitle": "✕ profile ✕",
+  "status": "online",
+  "aboutTitle": "about me",
+  "cardTitle": "id card",
+  "marquee": [
+    "Electric",
+    "Fearless",
+    "Iconic",
+    "Untamed"
+  ],
+  "particles": [
+    "†",
+    "✕",
+    "⚡",
+    "⋆",
+    "✦",
+    "✕"
+  ],
+  "shop": {
+    "title": "Mi xatspace",
+    "subtitle": "xat.me/TU_NICK ↗",
+    "url": "https://xat.me/TU_NICK"
+  },
+  "versions": {
+    "v1": {
+      "name": "V1.0",
+      "short": "V1",
+      "switchLabel": "activar V2.0",
+      "avatar": "assets/img/avatar-v1.jpg",
+      "caption": "TU_ALIAS ⚡",
+      "cover": "assets/img/cover-v1.jpg",
+      "music": "assets/audio/music.mp3",
+      "song": "Neon Circuit (demo)",
+      "quote": {
+        "text": "Own your chaos",
+        "highlight": "chaos",
+        "heart": false
+      },
+      "scribble": "— TU_ALIAS ✕",
+      "stickers": [
+        {
+          "icon": "✕",
+          "label": "Sometimes dev"
+        },
+        {
+          "icon": "†",
+          "label": "Gamer nocturno"
+        },
+        {
+          "icon": "☠",
+          "label": "Metalhead"
+        },
+        {
+          "icon": "♛",
+          "label": "Main character"
+        },
+        {
+          "icon": "crazy",
+          "label": "Chaotic neutral"
+        }
+      ],
+      "card": [
+        [
+          "alias",
+          "TU_ALIAS"
+        ],
+        [
+          "pronouns",
+          "He/him"
+        ],
+        [
+          "location",
+          "TU_CIUDAD"
+        ],
+        [
+          "listens to",
+          "TU_MÚSICA"
+        ],
+        [
+          "obsession",
+          "TU_HOBBY"
+        ]
+      ],
+      "trail": [
+        "†",
+        "✕",
+        "⚡",
+        "⋆"
+      ]
+    },
+    "v2": {
+      "name": "V2.0",
+      "short": "V2",
+      "switchLabel": "volver a V1.0",
+      "avatar": "assets/img/avatar-v2.jpg",
+      "caption": "TU_ALIAS ✦",
+      "cover": "assets/img/cover-v2.jpg",
+      "music": "assets/audio/music2.mp3",
+      "song": "Ember Drive (demo)",
+      "quote": {
+        "text": "No signal, no problem",
+        "highlight": "problem",
+        "heart": false
+      },
+      "scribble": "— TU_ALIAS ⚡",
+      "stickers": [
+        {
+          "icon": "✕",
+          "label": "The OG"
+        },
+        {
+          "icon": "†",
+          "label": "Night drive"
+        },
+        {
+          "icon": "☁",
+          "label": "Unbothered"
+        },
+        {
+          "icon": "♛",
+          "label": "Instant classic"
+        },
+        {
+          "icon": "crazy",
+          "label": "Overthinker"
+        }
+      ],
+      "card": [
+        [
+          "alias",
+          "TU_ALIAS"
+        ],
+        [
+          "pronouns",
+          "He/him"
+        ],
+        [
+          "location",
+          "TU_CIUDAD"
+        ],
+        [
+          "listens to",
+          "TU_MÚSICA"
+        ],
+        [
+          "obsession",
+          "TU_HOBBY"
+        ]
+      ],
+      "trail": [
+        "✦",
+        "✧",
+        "⚡",
+        "·"
+      ]
+    }
+  },
+  "switchBadge": "NEW",
+  "boot": {
+    "logo": "V2.0",
+    "skip": "toca para saltar",
+    "lines": [
+      "booting V2.0 ...",
+      "loading memories ........ ok",
+      "swapping brain.exe ...... ok",
+      "syncing Ember Drive ..... ok",
+      "color.mode = ember ...... ok",
+      "all systems online ⚡"
+    ]
+  },
+  "player": {
+    "playing": "playing",
+    "paused": "paused",
+    "beat": 1,
+    "realEqualizer": true
+  },
+  "letters": {
+    "msPerChar": 45,
+    "maxSeconds": 28,
+    "hint": "toca para leer todo ⚡",
+    "visit": "visitar su space",
+    "noPage": "aún sin casita",
+    "noPageNote": "todavía no hay página"
+  },
+  "friendsPanel": {
+    "button": "Friends",
+    "title": "friends",
+    "note": "Dedicatorias ⚡",
+    "wallLink": "ver el muro completo ↓",
+    "error": "no se pudieron cargar las dedicatorias :("
+  },
+  "wall": {
+    "show": true,
+    "title": "el muro",
+    "subtitle": "dedicatorias · toca una para leerla ⚡"
+  }
+}

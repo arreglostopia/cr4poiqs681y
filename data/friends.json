@@ -1,0 +1,29 @@
+[
+  {
+    "nombre": "Amigo 1",
+    "nick": "TU_AMIGO_1",
+    "destacado": true,
+    "alias": "Mi hermano",
+    "avatar": "",
+    "dedicatoria": "Aquí va la dedicatoria de ejemplo de tu amigo. Cuenta cómo os conocisteis, alguna anécdota o lo que quieras decirle.\n\nEdita este texto en data/friends.json y cambia su nombre, apodo y enlace por los de tu amigo de verdad. ⚡",
+    "web": "https://xat.me/TU_AMIGO_1"
+  },
+  {
+    "nombre": "Amigo 2",
+    "nick": "TU_AMIGO_2",
+    "destacado": true,
+    "alias": "Compañero de partidas",
+    "avatar": "",
+    "dedicatoria": "Dedicatoria de ejemplo para tu segundo amigo. Podéis poner vuestro apodo interno, una broma que solo entendáis vosotros o un recuerdo que os haga gracia.\n\nBorra este ejemplo o edítalo a tu gusto en data/friends.json. ⚡",
+    "web": "https://xat.me/TU_AMIGO_2"
+  },
+  {
+    "nombre": "Amigo 3",
+    "nick": "TU_AMIGO_3",
+    "destacado": true,
+    "alias": "Socio de noches",
+    "avatar": "",
+    "dedicatoria": "Tercera dedicatoria de ejemplo: ideal para ese amigo con el que siempre estás en xat hasta tarde.\n\nSustituye el texto y el enlace del botón «visitar su space» en data/friends.json. ⚡",
+    "web": "https://xat.me/TU_AMIGO_3"
+  }
+]

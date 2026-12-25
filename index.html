@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-t="pageTitle">NEXUS</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/rock-salt.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/home.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="modulepreload" href="js/shared/dom.js">
+<link rel="modulepreload" href="js/shared/effects.js">
+<link rel="modulepreload" href="js/home/fire.js">
+<link rel="modulepreload" href="js/home/glitch.js">
+<link rel="modulepreload" href="js/home/decor.js">
+<script src="js/shared/check-server.js"></script>
+<script src="js/home/early-enter.js"></script>
+<script type="module" src="js/home/main.js"></script>
+<link rel="prefetch" href="perfil.html">
+<link rel="prefetch" href="css/profile.css">
+<link rel="prefetch" href="js/profile/main.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/card.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/letters.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/friends.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/wall.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/player.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/versions.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/rain.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/equalizer.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/music.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/boot.js" as="script" crossorigin>
+<link rel="prefetch" href="js/profile/glitch.js" as="script" crossorigin>
+<link rel="prefetch" href="assets/fonts/cormorant-italic.woff2" as="font" crossorigin>
+<link rel="prefetch" href="assets/fonts/cormorant.woff2" as="font" crossorigin>
+<link rel="prefetch" href="assets/img/avatar-v1.jpg" as="image">
+<link rel="prefetch" href="assets/img/cover-v1.jpg" as="image">
+</head>
+<body>
+
+<canvas id="fireCanvas"></canvas>
+<div class="aurora"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div id="sparkles"></div>
+<div class="vignette"></div>
+<div class="scanlines"></div>
+<div class="checker-top"></div>
+<div class="corner c-tl">✕</div><div class="corner c-tr">✕</div>
+<div class="corner c-bl">†</div><div class="corner c-br">⚡</div>
+
+<div id="flash"></div>
+
+<div id="glitch-overlay">
+  <div class="g-scan"></div>
+  <canvas id="glitch-canvas"></canvas>
+  <div class="g-tear" style="top:15%;height:3px;animation-delay:0s;"></div>
+  <div class="g-tear" style="top:32%;height:2px;animation-delay:.03s;"></div>
+  <div class="g-tear" style="top:48%;height:5px;animation-delay:.06s;"></div>
+  <div class="g-tear" style="top:67%;height:2px;animation-delay:.02s;"></div>
+  <div class="g-tear" style="top:83%;height:4px;animation-delay:.05s;"></div>
+  <div class="g-band" style="top:20%;height:40px;background:rgba(47,139,255,.14);animation-delay:.04s;"></div>
+  <div class="g-band" style="top:55%;height:20px;background:rgba(0,240,255,.08);animation-delay:.07s;"></div>
+  <div class="g-band" style="top:75%;height:60px;background:rgba(255,255,255,.06);animation-delay:.01s;"></div>
+</div>
+
+<iframe id="profile-frame" title="Profile"></iframe>
+
+<audio id="bgm" loop></audio>
+
+<div id="splash">
+  <div class="tilt" id="tilt">
+    <div class="win-wrap" id="winWrap">
+      <div class="win">
+        <div class="tag t2" data-t="tag"></div>
+
+        <div class="checker"></div>
+        <div class="titlebar">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <span class="tb-title" data-t="windowTitle"></span>
+          <div class="tb-line"></div>
+          <span class="tb-live" data-t="status"></span>
+        </div>
+
+        <div class="win-body">
+          <div class="glitter" id="glitter"></div>
+          <h1 class="title" data-text="" data-t="title"></h1>
+          <div class="sub" data-t="subtitle"></div>
+
+          <div class="ornament">
+            <div class="orn-line"></div><div class="orn-glyph">✦</div><div class="orn-line"></div>
+          </div>
+
+          <button class="start-btn" id="startBtn">
+            <span class="ring"></span><span class="ring r2"></span>
+            <span class="heart">⚡</span>
+            <span class="lbl" data-text="" data-t="button"></span>
+            <span class="heart">⚡</span>
+          </button>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <div class="press" data-t="hint"></div>
+</div>
+
+</body>
+</html>
