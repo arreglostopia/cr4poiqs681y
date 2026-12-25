@@ -1,6 +1,6 @@
 import { $, mk } from '../shared/dom.js';
 import { burstFrom } from '../shared/effects.js';
-import { openLetter, initialOf } from './letters.js';
+import { openLetter, initialOf, metaOf } from './letters.js';
 
 let open = false;
 export const isPanelOpen = () => open;
@@ -33,7 +33,7 @@ function friendItem(friend, index, n) {
     avatar.onerror = () => avatar.replaceWith(mk('span', 'friend-avatar friend-initial', initialOf(friend)));
   }
   const info = mk('span', 'friend-info');
-  info.append(mk('span', 'friend-name', friend.nick || friend.name), mk('span', 'friend-status', friend.alias));
+  info.append(mk('span', 'friend-name', friend.nick || friend.name), mk('span', 'friend-status', metaOf(friend)));
   el.append(
     mk('span', 'fi-num', String(n + 1).padStart(2, '0')),
     mk('span', 'fi-caret', '▸'),

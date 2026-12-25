@@ -183,7 +183,8 @@
     "hint": "tap to read it all ⚡",
     "visit": "visit their space",
     "noPage": "no home yet",
-    "noPageNote": "no page yet"
+    "noPageNote": "no page yet",
+    "empty": "> ACCESS DENIED_\nERR 403 // no dedication found\n\nThis friend hasn't left a message yet ⚡"
   },
   "friendsPanel": {
     "button": "Friends",

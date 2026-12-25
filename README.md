@@ -35,7 +35,7 @@ because of the browsers' autoplay policy). Press the **ACTIVATE V2.0** button to
 | `profile.html` | The profile page loaded inside the splash. |
 | `data/home.json` | Cover texts: `pageTitle`, `title` (`ENTER NEXUS`), `subtitle`, `tag`, `path`, `button`, `hint`. |
 | `data/profile.json` | The whole profile: ID, card, quote, stickers, V1 and V2 versions, boot, player, friends and wall. |
-| `data/friends.json` | Friends and dedications (3 editable samples). |
+| `data/friends.json` | Friends and dedications (iMiaa and neliaguadalupe; edit or add your own). |
 | `assets/img/avatar-v1.jpg`, `avatar-v2.jpg` | V1 and V2 avatars (square; 1024×1024 is plenty). |
 | `assets/img/cover-v1.jpg`, `cover-v2.jpg` | Covers that spin in the player (square). |
 | `assets/audio/music.mp3`, `music2.mp3` | V1 and V2 songs (played on loop). |
@@ -64,7 +64,7 @@ Tips for `profile.json`:
 - `quote.highlight` must be a **single word** from `quote.text` (it is painted in the accent color).
 - `stickers[].icon` accepts text (`✕`, `†`, `☠`, `♛`, `☁`, etc.) or the special value `crazy`.
 - `wall.show`: `true` shows the notes wall under the profile; `false` hides it (it is currently `false` so it only shows inside the Friends window; set it to `true` if you want the bottom wall back).
-- `letters`: speed and copy for the dedications modal.
+- `letters`: speed, copy and the `empty` fallback shown when a friend has no dedication yet.
 - `boot.lines`: boot screen lines when switching to V2 (skipped if `prefers-reduced-motion` is active).
 
 For friends (`data/friends.json`), each entry looks like this:
@@ -73,6 +73,7 @@ For friends (`data/friends.json`), each entry looks like this:
 {
   "name": "Friend 1",
   "nick": "YOUR_FRIEND_1",
+  "id": "YOUR_FRIEND_ID",
   "featured": true,
   "alias": "My brother",
   "avatar": "",
@@ -82,6 +83,8 @@ For friends (`data/friends.json`), each entry looks like this:
 ```
 
 - `featured: true` shows it in the **Friends** panel. Add `"hidden": true` to hide it without deleting it.
+- `id` is the friend's xat ID; when present it appears next to the alias (for example `id 10000051`) in the Friends list and the dedication window.
+- If `dedication` is empty, the dedication window types the fallback from `profile.json` → `letters.empty` (`> ACCESS DENIED_ / ERR 403 // no dedication found`).
 - If `avatar` is empty a circle with the initial is shown; if you provide a path (for example
   `assets/friends/alex.png`), that image is used.
 - `web` feeds the 'visit their space' button in the modal; leave it empty and it shows 'no home yet'.
@@ -179,7 +182,8 @@ This project is versioned with git to keep every stage:
 - Tag `v1.7.1` → **V1.7.1**, the Friends command line shows `: select a friend` while the wall is hidden, driven by `friendsPanel.cmd`, and hides that hint automatically if the wall comes back.
 - Tag `v1.8-crt` → **V1.8**, subtle CRT screen mode across the whole site: global scanlines + vignette + phosphor glow overlay (on cover and profile, also above the modal and boot), dimmed aurora, sparkles turned into phosphor dust (`·`, `0`, `1`, `+`) and player cover with scanlines. The cover window also uses the tabline (`1 welcome ●`, `~/nexus` and `ONLINE`), no checkerboard or corner glyphs.
 - Tag `v1.9-en` → **V1.9**, everything in English: UI copy, `data/*.json` values, Friends keys (`name`, `featured`, `hidden`, `dedication`), accessibility labels, console messages and CSS comments; the profile file is renamed from `perfil.html` to `profile.html`, the wall id to `#wall`, the dedication window classes to `.letter-*` and the path to `~/dedications/`. No visual changes.
+- Tag `v1.10-friends` → **V1.10**, the friends list is filled with **iMiaa** (xat ID 10000051, alias `Co-op partner`) and **neliaguadalupe** (xat ID 382017253, alias `Co-op partner · aunt & best friend`), each with their `xat.me` link; friends now support an `id` field shown beside the alias, and a friend with no dedication displays the retro game/terminal `letters.empty` fallback (`> ACCESS DENIED_` / `ERR 403 // no dedication found` / `This friend hasn't left a message yet ⚡`).
 
-To go back to any stage: `git checkout v1.0-azul`, `git checkout v1.1-collage`, `git checkout v1.2-terminal`, `git checkout v1.3-codec`, `git checkout v1.4-portada`, `git checkout v1.5-coherente`, `git checkout v1.6-vim`, `git checkout v1.6.1`, `git checkout v1.6.2`, `git checkout v1.7-tabline`, `git checkout v1.7.1`, `git checkout v1.8-crt` or `git checkout v1.9-en`.
+To go back to any stage: `git checkout v1.0-azul`, `git checkout v1.1-collage`, `git checkout v1.2-terminal`, `git checkout v1.3-codec`, `git checkout v1.4-portada`, `git checkout v1.5-coherente`, `git checkout v1.6-vim`, `git checkout v1.6.1`, `git checkout v1.6.2`, `git checkout v1.7-tabline`, `git checkout v1.7.1`, `git checkout v1.8-crt`, `git checkout v1.9-en` or `git checkout v1.10-friends`.
 
 If you publish on GitHub Pages, upload the branch you want to show (or merge `diseno-collage` into `main` once you are happy).

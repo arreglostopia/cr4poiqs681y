@@ -6,6 +6,7 @@ let current = null, returnFocus = null, follow = true, timer = 0;
 let finishTyping = () => {};
 
 export const initialOf = f => (Array.from((f.name || '').trim())[0] || '★').toUpperCase();
+export const metaOf = f => [f.alias, f.id ? 'id ' + f.id : ''].filter(Boolean).join(' · ');
 export const isLetterOpen = () => current !== null;
 export function setLetters(list) { letters = list; }
 
@@ -128,7 +129,7 @@ export function openLetter(index) {
 
   showAvatar(friend);
   $('letter-name').textContent = friend.name || '';
-  $('letter-alias').textContent = friend.alias || '';
+  $('letter-alias').textContent = metaOf(friend);
   const slug = String(friend.nick || friend.name || 'friend').trim().toLowerCase().replace(/[^a-z0-9_]+/g, '-');
   $('letter-path').textContent = '~/dedications/' + slug;
   showHome(friend);
@@ -141,7 +142,7 @@ export function openLetter(index) {
 
   returnFocus = document.activeElement;
   $('letter-close').focus({ preventScroll: true });
-  write(friend.dedication || '');
+  write(String(friend.dedication || '').trim() || config.empty || 'Access denied.');
 }
 
 export function closeLetter() {

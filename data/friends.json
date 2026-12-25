@@ -1,29 +1,22 @@
 [
   {
-    "name": "Friend 1",
-    "nick": "FRIEND_1",
+    "name": "iMiaa",
+    "nick": "iMiaa",
+    "id": "10000051",
     "featured": true,
-    "alias": "My brother",
+    "alias": "Co-op partner",
     "avatar": "",
-    "dedication": "Your friend's sample dedication goes here. Tell how you met, a funny story or whatever you want to say to them.\n\nEdit this text in data/friends.json and replace their name, alias and link with your real friend's. ⚡",
-    "web": "https://xat.me/FRIEND_1"
+    "dedication": "",
+    "web": "https://xat.me/iMiaa"
   },
   {
-    "name": "Friend 2",
-    "nick": "FRIEND_2",
+    "name": "neliaguadalupe",
+    "nick": "neliaguadalupe",
+    "id": "382017253",
     "featured": true,
-    "alias": "Player two",
+    "alias": "Co-op partner · aunt & best friend",
     "avatar": "",
-    "dedication": "Sample dedication for your second friend. Put your inside nickname, a joke only the two of you understand, or a memory that always makes you laugh.\n\nDelete this sample or edit it to taste in data/friends.json. ⚡",
-    "web": "https://xat.me/FRIEND_2"
-  },
-  {
-    "name": "Friend 3",
-    "nick": "FRIEND_3",
-    "featured": true,
-    "alias": "Night owl",
-    "avatar": "",
-    "dedication": "Third sample dedication: perfect for that friend you're always on xat with until late.\n\nReplace the text and the link behind the 'visit their space' button in data/friends.json. ⚡",
-    "web": "https://xat.me/FRIEND_3"
+    "dedication": "",
+    "web": "https://xat.me/neliaguadalupe"
   }
 ]
