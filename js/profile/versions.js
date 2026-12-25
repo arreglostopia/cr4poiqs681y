@@ -1,7 +1,7 @@
 import { $, mk, REDUCED } from '../shared/dom.js';
 import { scramble, setTrail, burstFrom } from '../shared/effects.js';
 import { buildCard, setFlip } from './card.js';
-import { changeMusic, preloadMusic } from './music.js';
+import { changeMusic, preloadMusic, inParent } from './music.js';
 import { fitTitle } from './player.js';
 import { runBoot } from './boot.js';
 import { runGlitch } from './glitch.js';
@@ -119,6 +119,7 @@ function switchVersion() {
 export function initVersions(profile) {
   data = profile;
   render('v1', 0);
+  if (!inParent()) changeMusic(data.versions.v1.music);
   $('v2-btn').addEventListener('click', switchVersion);
   $('stickers').addEventListener('click', e => {
     const sticker = e.target.closest('.sticker');

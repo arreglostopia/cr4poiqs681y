@@ -25,7 +25,6 @@ function friendItem(friend, index, n) {
   const el = mk('button', 'friend-item');
   el.type = 'button';
   el.style.setProperty('--i', n);
-  el.style.setProperty('--r', (n % 2 ? 1 : -1) * 1.2 + 'deg');
   const avatar = friend.avatar ? mk('img', 'friend-avatar') : mk('span', 'friend-avatar friend-initial', initialOf(friend));
   if (friend.avatar) {
     avatar.alt = '';
@@ -34,8 +33,21 @@ function friendItem(friend, index, n) {
   }
   const info = mk('span', 'friend-info');
   info.append(mk('span', 'friend-name', friend.nick || friend.nombre), mk('span', 'friend-status', friend.alias));
-  el.append(avatar, info, mk('span', 'friend-online ' + (friend.online === false ? 'offline-dot' : 'online-dot')));
+  el.append(
+    mk('span', 'fi-num', String(n + 1).padStart(2, '0')),
+    mk('span', 'fi-caret', '▸'),
+    avatar,
+    info,
+    mk('span', 'friend-online ' + (friend.online === false ? 'offline-dot' : 'online-dot')),
+    mk('span', 'fi-enter', '→')
+  );
   el.addEventListener('click', e => { burstFrom(el, e); openLetter(index); });
+  return el;
+}
+
+function tildes() {
+  const el = mk('div', 'fp-tildes', Array(16).fill('~').join('\n'));
+  el.setAttribute('aria-hidden', 'true');
   return el;
 }
 
@@ -44,7 +56,7 @@ export function buildFriends(friends) {
   friends.forEach((f, index) => {
     if (f.destacado && !f.oculto) items.push(friendItem(f, index, items.length));
   });
-  $('friends-inner').replaceChildren(...items);
+  $('friends-inner').replaceChildren(...items, tildes());
   $('fp-count').textContent = items.length;
 }
 

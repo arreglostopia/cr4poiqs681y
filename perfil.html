@@ -12,8 +12,8 @@
 <link rel="preload" href="assets/fonts/share-tech-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/profile.json" as="fetch" crossorigin>
 <link rel="preload" href="data/friends.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="css/fonts.css?v=1.5">
-<link rel="stylesheet" href="css/profile.css?v=1.5">
+<link rel="stylesheet" href="css/fonts.css?v=1.6">
+<link rel="stylesheet" href="css/profile.css?v=1.6">
 <link rel="modulepreload" href="js/shared/dom.js">
 <link rel="modulepreload" href="js/shared/effects.js">
 <link rel="modulepreload" href="js/profile/card.js">
@@ -28,7 +28,7 @@
 <link rel="modulepreload" href="js/profile/boot.js">
 <link rel="modulepreload" href="js/profile/glitch.js">
 <script src="js/shared/check-server.js"></script>
-<script type="module" src="js/profile/main.js?v=1.5"></script>
+<script type="module" src="js/profile/main.js?v=1.6"></script>
 </head>
 <body>
 
@@ -38,8 +38,10 @@
 
 <div id="dedi-overlay"></div>
 <div id="dedi-modal" role="dialog" aria-modal="true" aria-labelledby="dedi-name">
-  <div class="tape"></div>
-  <div class="tape t2"></div>
+  <div class="dedi-tabline" aria-hidden="true">
+    <span class="dedi-tab"><i>1</i><b>dedicatoria</b><em>●</em></span>
+    <span class="dedi-tab-path" id="dedi-path"></span>
+  </div>
   <div class="dedi-header">
     <div class="dedi-avatar-frame">
       <img id="dedi-avatar" alt="">
@@ -55,12 +57,21 @@
       </svg>
     </button>
   </div>
+  <div class="dedi-label" aria-hidden="true" data-t="letters.hint"></div>
   <div class="dedi-body" id="dedi-body">
-    <div class="dedi-label" aria-hidden="true" data-t="letters.hint"></div>
+    <div class="dedi-gutter" id="dedi-gutter" aria-hidden="true"></div>
     <div id="dedi-text"></div>
   </div>
+  <div class="dedi-status" aria-hidden="true">
+    <span class="dedi-mode">NORMAL</span>
+    <span class="dedi-branch">main</span>
+    <span class="dedi-file">dedicatoria</span>
+    <span class="dedi-spacer"></span>
+    <span class="dedi-enc">utf-8 · unix</span>
+    <span class="dedi-pos" id="dedi-pos">ln 1, col 1</span>
+  </div>
   <div class="dedi-foot">
-    <span class="dedi-foot-note" id="home-note"></span>
+    <span class="dedi-prompt" aria-hidden="true">:</span>
     <a class="home-btn empty" id="dedi-home" target="_blank" rel="noopener noreferrer" aria-disabled="true">
       <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
         <circle class="puff" cx="29" cy="9" r="2.4"/><circle class="puff p2" cx="29" cy="9" r="2"/>
@@ -73,6 +84,7 @@
       </svg>
       <span id="home-label"></span>
     </a>
+    <span class="dedi-foot-note" id="home-note"></span>
   </div>
 </div>
 
@@ -159,14 +171,31 @@
   </div>
 
   <div class="friends-panel" id="friends-panel" aria-hidden="true">
+    <div class="fp-tabline" aria-hidden="true">
+      <span class="fp-tab"><i>1</i><b data-t="friendsPanel.title"></b><em>●</em></span>
+      <span class="fp-tab-path" id="fp-shop"></span>
+    </div>
     <div class="fp-head">
       <span class="fp-title" data-t="friendsPanel.title"></span>
       <span class="fp-count" id="fp-count"></span>
       <button type="button" class="fp-close" id="fp-close" aria-label="Cerrar amigos">✕</button>
     </div>
     <div class="fp-note" data-t="friendsPanel.note"></div>
-    <div class="friends-inner" id="friends-inner"></div>
-    <button type="button" class="fp-wall" id="fp-wall" data-t="friendsPanel.wallLink" hidden></button>
+    <div class="fp-body">
+      <div class="friends-inner" id="friends-inner"></div>
+    </div>
+    <div class="fp-status" aria-hidden="true">
+      <span class="fp-mode">NORMAL</span>
+      <span class="fp-branch">main</span>
+      <span class="fp-buf" data-t="friendsPanel.title"></span>
+      <span class="fp-spacer"></span>
+      <span class="fp-enc">utf-8 · unix</span>
+      <span class="fp-pos">ln 1, col 1</span>
+    </div>
+    <div class="fp-cmdline">
+      <span class="fp-prompt" aria-hidden="true">:</span>
+      <button type="button" class="fp-wall" id="fp-wall" data-t="friendsPanel.wallLink" hidden></button>
+    </div>
   </div>
 </main>
 

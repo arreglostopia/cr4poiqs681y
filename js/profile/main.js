@@ -42,6 +42,7 @@ async function init() {
   const profile = await loadJSON('data/profile.json');
   fillTexts(profile);
   $('shop').href = profile.shop.url;
+  $('fp-shop').textContent = '~/' + profile.shop.url.replace(/^https?:\/\//, '').replace(/\/$/, '');
   buildMarquee(profile.marquee);
   initSparkles(profile.particles, 12);
   initTrail();

@@ -44,21 +44,45 @@ function pauseAfter(char, next) {
   return 0;
 }
 
+function setPos(revealed) {
+  const el = $('dedi-pos');
+  if (!el) return;
+  const parts = revealed.split('\n');
+  el.textContent = 'ln ' + parts.length + ', col ' + (parts[parts.length - 1].length + 1);
+}
+
+function fitGutter() {
+  const body = $('dedi-body'), text = $('dedi-text'), gutter = $('dedi-gutter');
+  if (!body || !text || !gutter) return;
+  const lh = parseFloat(getComputedStyle(text).lineHeight) || 25;
+  const bcs = getComputedStyle(body);
+  const pad = parseFloat(bcs.paddingTop) + parseFloat(bcs.paddingBottom);
+  const lines = Math.max(1, Math.round(text.scrollHeight / lh));
+  const room = Math.max(lines, Math.floor((body.clientHeight - pad) / lh));
+  const frag = document.createDocumentFragment();
+  for (let i = 1; i <= room; i++) frag.appendChild(mk('div', i <= lines ? 'dg-n' : 'dg-t', i <= lines ? String(i) : '~'));
+  gutter.replaceChildren(frag);
+}
+
 function write(text) {
   const textEl = $('dedi-text'), body = $('dedi-body');
   const chars = Array.from(text);
   body.scrollTop = 0;
   clearInterval(timer);
+  setPos('');
   finishTyping = () => {
     clearInterval(timer);
     textEl.textContent = text;
     body.classList.remove('typing');
     finishTyping = () => {};
+    setPos(text);
+    fitGutter();
   };
   if (REDUCED || !chars.length) return finishTyping();
 
   const spans = chars.map(c => mk('span', 'ch', c));
   textEl.replaceChildren(...spans);
+  requestAnimationFrame(fitGutter);
   let total = 0;
   const startAt = chars.map((c, i) => {
     const t = total;
@@ -79,6 +103,9 @@ function write(text) {
     if (from) spans[from - 1].classList.remove('pen');
     const pen = spans[n - 1];
     pen.classList.add('pen');
+    let revealed = '';
+    for (let i = 0; i < n; i++) revealed += chars[i];
+    setPos(revealed);
     if (follow && performance.now() > nextScroll) {
       const over = pen.getBoundingClientRect().bottom - body.getBoundingClientRect().bottom + 40;
       if (over > 0) {
@@ -102,6 +129,8 @@ export function openLetter(index) {
   showAvatar(friend);
   $('dedi-name').textContent = friend.nombre || '';
   $('dedi-alias').textContent = friend.alias || '';
+  const slug = String(friend.nick || friend.nombre || 'amigo').trim().toLowerCase().replace(/[^a-z0-9_]+/g, '-');
+  $('dedi-path').textContent = '~/dedicatorias/' + slug;
   showHome(friend);
 
   $('dedi-overlay').classList.add('show');
@@ -134,6 +163,7 @@ export function initLetters(cfg) {
   ['wheel', 'touchmove', 'pointerdown'].forEach(ev =>
     body.addEventListener(ev, () => { follow = false; }, { passive: true }));
   body.addEventListener('click', () => finishTyping());
+  window.addEventListener('resize', () => { if (current !== null) fitGutter(); });
   $('dedi-overlay').addEventListener('click', closeLetter);
   $('dedi-close').addEventListener('click', closeLetter);
   $('dedi-modal').addEventListener('keydown', e => {
