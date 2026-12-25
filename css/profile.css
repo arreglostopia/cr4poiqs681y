@@ -17,7 +17,9 @@
 }
 
 /* V2.0 — EMBER CRIMSON (modo alternativo) */
+:root { --quote-max: 46px; }
 :root.v2 {
+  --quote-max: 39px;
   --void: #08050a;
   --plum: #2a0a0a;
   --orchid: #e02b2b;
@@ -872,8 +874,8 @@ html.mini .v2-ring { animation-name: v2RingMini; }
    Marquee inclinado abajo · botón V2 abajo-derecha
    ============================================================ */
 body { padding: 80px 20px 92px; }
-.window { width: min(820px, 100%); }
-.wall { width: min(820px, 100%); }
+.window { width: min(720px, 100%); }
+.wall { width: min(720px, 100%); }
 
 .checker {
   height: 14px;
@@ -896,13 +898,13 @@ body { padding: 80px 20px 92px; }
 
 .layout {
   position: relative; z-index: 5;
-  grid-template-columns: minmax(0, 1fr) 292px;
+  grid-template-columns: minmax(0, 1fr) 280px;
   align-items: stretch;
 }
-.main { grid-column: 1; grid-row: 1; padding: 20px 4px 32px 42px; }
+.main { grid-column: 1; grid-row: 1; padding: 20px 24px 16px 42px; }
 .side {
   grid-column: 2; grid-row: 1;
-  padding: 82px 0 0;
+  padding: 70px 0 0;
   border-right: 0;
   align-items: flex-end;
   justify-content: flex-start;
@@ -910,7 +912,7 @@ body { padding: 80px 20px 92px; }
 
 .quote { padding: 0; }
 .quote::before { display: none; }
-.quote p { font-size: clamp(30px, 4vw, 44px); }
+.quote p { font-size: clamp(30px, 3.7vw, var(--quote-max, 46px)); }
 .scribble { margin-top: 8px; font-size: 15px; }
 .about-head { margin-top: 16px; font-size: 22px; }
 
@@ -918,8 +920,8 @@ body { padding: 80px 20px 92px; }
   flex-direction: column; flex-wrap: nowrap; align-items: flex-start;
   gap: 6px; margin-top: 10px; padding-bottom: 0;
 }
-.stickers .sticker:nth-child(even) { margin-left: 48px; }
-.sticker { padding: 6px 18px 6px 13px; font-size: 20px; gap: 8px; }
+.stickers .sticker:nth-child(even) { margin-left: 56px; }
+.sticker { padding: 6px 21px 6px 14px; font-size: 22px; gap: 8px; }
 .sticker i { font-size: 22px; }
 .sticker .crazy { width: 24px; height: 24px; }
 
@@ -934,7 +936,7 @@ body { padding: 80px 20px 92px; }
 .fp-note { margin: 8px 0 12px; }
 
 .polaroid-wrap {
-  width: 256px; height: 336px;
+  width: 288px; height: 372px;
   margin: 0 -22px 0 auto;
   animation: swayCollage 6s ease-in-out infinite;
 }
