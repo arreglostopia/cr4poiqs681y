@@ -62,7 +62,7 @@ Consejos para `profile.json`:
   `music`, `song`, `quote`, `scribble`, `stickers`, `card` y `trail`.
 - `quote.highlight` debe ser **una sola palabra** del texto de `quote.text` (se pinta en color de acento).
 - `stickers[].icon` admite texto (`✕`, `†`, `☠`, `♛`, `☁`, etc.) o el valor especial `crazy`.
-- `wall.show`: `true` muestra el muro de notas debajo del perfil; `false` lo oculta.
+- `wall.show`: `true` muestra el muro de notas debajo del perfil; `false` lo oculta (ahora está en `false` para que solo se vea dentro de la ventana de Friends; ponlo en `true` si quieres recuperar el muro de abajo).
 - `letters`: velocidad y textos del modal de dedicatorias.
 - `boot.lines`: líneas de la pantalla de arranque al pasar a V2 (si usas `prefers-reduced-motion` se salta).
 

@@ -2219,8 +2219,8 @@ html.mini .v2-badge { top: -8px; right: -10px; padding: 1px 5px; font-size: 7px;
   transition: background .15s, color .15s;
 }
 .window .fp-wall::before { content: none; }
-.window .fp-wall::after {
-  content: '▌'; margin-left: 4px; color: var(--an-green);
+.window .fp-cmdline::after {
+  content: '▌'; margin-left: 2px; color: var(--an-green);
   animation: caret .9s steps(1) infinite;
 }
 .window .fp-wall:hover { background: rgba(var(--ac), .16); color: var(--an-bright); }

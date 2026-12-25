@@ -193,7 +193,7 @@
     "error": "no se pudieron cargar las dedicatorias :("
   },
   "wall": {
-    "show": true,
+    "show": false,
     "title": "el muro",
     "subtitle": "dedicatorias · toca una para leerla ⚡"
   }
